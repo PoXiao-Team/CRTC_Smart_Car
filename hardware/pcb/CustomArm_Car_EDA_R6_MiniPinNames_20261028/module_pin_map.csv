@@ -1,0 +1,73 @@
+﻿ref,pin,label,net,status
+U1,1,VB,,user-symbol-numbering; physical-board-match-required
+U1,2,PC13,,user-symbol-numbering; physical-board-match-required
+U1,3,PC14,,user-symbol-numbering; physical-board-match-required
+U1,4,PC15,,user-symbol-numbering; physical-board-match-required
+U1,5,PA0,SRV4_PWM,user-symbol-numbering; physical-board-match-required
+U1,6,PA1,,user-symbol-numbering; physical-board-match-required
+U1,7,PA2,,user-symbol-numbering; physical-board-match-required
+U1,8,PA3,,user-symbol-numbering; physical-board-match-required
+U1,9,PA4,,user-symbol-numbering; physical-board-match-required
+U1,10,PA5,,user-symbol-numbering; physical-board-match-required
+U1,11,PA6,M_LR_IN1,user-symbol-numbering; physical-board-match-required
+U1,12,PA7,M_RR_IN1,user-symbol-numbering; physical-board-match-required
+U1,13,PB0,M_LF_IN1,user-symbol-numbering; physical-board-match-required
+U1,14,PB1,M_RF_IN1,user-symbol-numbering; physical-board-match-required
+U1,15,PB10,,user-symbol-numbering; physical-board-match-required
+U1,16,PB11,,user-symbol-numbering; physical-board-match-required
+U1,17,NRST,,user-symbol-numbering; physical-board-match-required
+U1,18,3V3,+3V3,user-symbol-numbering; physical-board-match-required
+U1,19,GND,GND,user-symbol-numbering; physical-board-match-required
+U1,20,GND,GND,user-symbol-numbering; physical-board-match-required
+U2,1,PB12,DRV_EN,user-symbol-numbering; physical-board-match-required
+U2,2,PB13,,user-symbol-numbering; physical-board-match-required
+U2,3,PB14,,user-symbol-numbering; physical-board-match-required
+U2,4,PB15,,user-symbol-numbering; physical-board-match-required
+U2,5,PA8,M_LR_IN2,user-symbol-numbering; physical-board-match-required
+U2,6,PA9,M_RR_IN2,user-symbol-numbering; physical-board-match-required
+U2,7,PA10,M_LF_IN2,user-symbol-numbering; physical-board-match-required
+U2,8,PA11,M_RF_IN2,user-symbol-numbering; physical-board-match-required
+U2,9,PA12,,user-symbol-numbering; physical-board-match-required
+U2,10,PA15,,user-symbol-numbering; physical-board-match-required
+U2,11,PB3,PS2_ATT,user-symbol-numbering; physical-board-match-required
+U2,12,PB4,PS2_CLK,user-symbol-numbering; physical-board-match-required
+U2,13,PB5,PS2_CMD,user-symbol-numbering; physical-board-match-required
+U2,14,PB6,PS2_DAT,user-symbol-numbering; physical-board-match-required
+U2,15,PB7,SRV1_PWM,user-symbol-numbering; physical-board-match-required
+U2,16,PB8,SRV2_PWM,user-symbol-numbering; physical-board-match-required
+U2,17,PB9,SRV3_PWM,user-symbol-numbering; physical-board-match-required
+U2,18,5V,+5V_SYS,user-symbol-numbering; physical-board-match-required
+U2,19,GND,GND,user-symbol-numbering; physical-board-match-required
+U2,20,3V3,+3V3,user-symbol-numbering; physical-board-match-required
+P1,1,NC1 / verify module,,DRV8833 confirmed by user; module pad connectivity still conditional
+P1,2,AIN2,M_LR_IN2,DRV8833 confirmed by user; module pad connectivity still conditional
+P1,3,AIN1,M_LR_IN1,DRV8833 confirmed by user; module pad connectivity still conditional
+P1,4,STBY/nSLEEP,DRV_EN,DRV8833 confirmed by user; module pad connectivity still conditional
+P1,5,BIN1,M_RR_IN1,DRV8833 confirmed by user; module pad connectivity still conditional
+P1,6,BIN2,M_RR_IN2,DRV8833 confirmed by user; module pad connectivity still conditional
+P1,7,NC2 / verify module,,DRV8833 confirmed by user; module pad connectivity still conditional
+P1,8,GND1,GND,DRV8833 confirmed by user; module pad connectivity still conditional
+P2,8,VM,+5V_SYS,DRV8833 confirmed by user; module pad connectivity still conditional
+P2,7,NC3 / verify module,,DRV8833 confirmed by user; module pad connectivity still conditional
+P2,6,GND2,GND,DRV8833 confirmed by user; module pad connectivity still conditional
+P2,5,AO1,M_LR_OUT1,DRV8833 confirmed by user; module pad connectivity still conditional
+P2,4,AO2,M_LR_OUT2,DRV8833 confirmed by user; module pad connectivity still conditional
+P2,3,BO2,M_RR_OUT2,DRV8833 confirmed by user; module pad connectivity still conditional
+P2,2,BO1,M_RR_OUT1,DRV8833 confirmed by user; module pad connectivity still conditional
+P2,1,GND3,GND,DRV8833 confirmed by user; module pad connectivity still conditional
+P3,1,NC1 / verify module,,DRV8833 confirmed by user; module pad connectivity still conditional
+P3,2,AIN2,M_LF_IN2,DRV8833 confirmed by user; module pad connectivity still conditional
+P3,3,AIN1,M_LF_IN1,DRV8833 confirmed by user; module pad connectivity still conditional
+P3,4,STBY/nSLEEP,DRV_EN,DRV8833 confirmed by user; module pad connectivity still conditional
+P3,5,BIN1,M_RF_IN1,DRV8833 confirmed by user; module pad connectivity still conditional
+P3,6,BIN2,M_RF_IN2,DRV8833 confirmed by user; module pad connectivity still conditional
+P3,7,NC2 / verify module,,DRV8833 confirmed by user; module pad connectivity still conditional
+P3,8,GND1,GND,DRV8833 confirmed by user; module pad connectivity still conditional
+P4,8,VM,+5V_SYS,DRV8833 confirmed by user; module pad connectivity still conditional
+P4,7,NC3 / verify module,,DRV8833 confirmed by user; module pad connectivity still conditional
+P4,6,GND2,GND,DRV8833 confirmed by user; module pad connectivity still conditional
+P4,5,AO1,M_LF_OUT1,DRV8833 confirmed by user; module pad connectivity still conditional
+P4,4,AO2,M_LF_OUT2,DRV8833 confirmed by user; module pad connectivity still conditional
+P4,3,BO2,M_RF_OUT2,DRV8833 confirmed by user; module pad connectivity still conditional
+P4,2,BO1,M_RF_OUT1,DRV8833 confirmed by user; module pad connectivity still conditional
+P4,1,GND3,GND,DRV8833 confirmed by user; module pad connectivity still conditional

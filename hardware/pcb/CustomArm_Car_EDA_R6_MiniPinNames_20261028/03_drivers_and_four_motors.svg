@@ -1,0 +1,287 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2360" height="1740" viewBox="0 0 2360 1740">
+<rect width="100%" height="100%" fill="white"/>
+<text x="38" y="54" font-family="Microsoft YaHei,sans-serif" font-size="34" fill="#203242" font-weight="700">03 R6 两DRV8833：每根控制线和马达线按脚号连接</text>
+<text x="38" y="93" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#596b79" font-weight="400">原PWMA/PWMB/VCC位置本版不接，标NC位置；其实际模块走线及STBY与nSLEEP对应仍须核对。</text>
+<rect x="45" y="150" width="1340" height="450" fill="none" stroke="#596b79" stroke-width="2"/>
+<text x="53" y="178" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="700">控制脚</text>
+<polyline points="165,150 165,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="178" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="700">脚名</text>
+<polyline points="355,150 355,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="178" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="700">网络</text>
+<polyline points="715,150 715,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="178" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="700">输出脚</text>
+<polyline points="835,150 835,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="178" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="700">脚名</text>
+<polyline points="1025,150 1025,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="178" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="700">网络</text>
+<polyline points="45,200 1385,200" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="228" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P1.1</text>
+<polyline points="165,150 165,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="228" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">NC1</text>
+<polyline points="355,150 355,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="228" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">不接</text>
+<polyline points="715,150 715,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="228" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P2.8</text>
+<polyline points="835,150 835,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="228" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">VM</text>
+<polyline points="1025,150 1025,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="228" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">+5V_SYS</text>
+<polyline points="45,250 1385,250" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="278" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P1.2</text>
+<polyline points="165,150 165,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="278" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">AIN2</text>
+<polyline points="355,150 355,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="278" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">M_LR_IN2</text>
+<polyline points="715,150 715,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="278" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P2.7</text>
+<polyline points="835,150 835,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="278" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">NC3</text>
+<polyline points="1025,150 1025,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="278" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">不接</text>
+<polyline points="45,300 1385,300" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="328" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P1.3</text>
+<polyline points="165,150 165,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="328" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">AIN1</text>
+<polyline points="355,150 355,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="328" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">M_LR_IN1</text>
+<polyline points="715,150 715,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="328" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P2.6</text>
+<polyline points="835,150 835,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="328" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">GND2</text>
+<polyline points="1025,150 1025,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="328" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">GND</text>
+<polyline points="45,350 1385,350" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="378" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P1.4</text>
+<polyline points="165,150 165,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="378" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">STBY/nSLEEP</text>
+<polyline points="355,150 355,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="378" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">DRV_EN</text>
+<polyline points="715,150 715,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="378" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P2.5</text>
+<polyline points="835,150 835,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="378" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">AO1</text>
+<polyline points="1025,150 1025,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="378" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">M_LR_OUT1</text>
+<polyline points="45,400 1385,400" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="428" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P1.5</text>
+<polyline points="165,150 165,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="428" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">BIN1</text>
+<polyline points="355,150 355,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="428" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">M_RR_IN1</text>
+<polyline points="715,150 715,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="428" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P2.4</text>
+<polyline points="835,150 835,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="428" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">AO2</text>
+<polyline points="1025,150 1025,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="428" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">M_LR_OUT2</text>
+<polyline points="45,450 1385,450" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="478" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P1.6</text>
+<polyline points="165,150 165,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="478" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">BIN2</text>
+<polyline points="355,150 355,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="478" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">M_RR_IN2</text>
+<polyline points="715,150 715,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="478" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P2.3</text>
+<polyline points="835,150 835,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="478" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">BO2</text>
+<polyline points="1025,150 1025,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="478" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">M_RR_OUT2</text>
+<polyline points="45,500 1385,500" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="528" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P1.7</text>
+<polyline points="165,150 165,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="528" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">NC2</text>
+<polyline points="355,150 355,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="528" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">不接</text>
+<polyline points="715,150 715,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="528" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P2.2</text>
+<polyline points="835,150 835,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="528" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">BO1</text>
+<polyline points="1025,150 1025,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="528" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">M_RR_OUT1</text>
+<polyline points="45,550 1385,550" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="578" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P1.8</text>
+<polyline points="165,150 165,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="578" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">GND1</text>
+<polyline points="355,150 355,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="578" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">GND</text>
+<polyline points="715,150 715,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="578" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P2.1</text>
+<polyline points="835,150 835,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="578" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">GND3</text>
+<polyline points="1025,150 1025,600" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="578" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">GND</text>
+<text x="1450" y="187" font-family="Microsoft YaHei,sans-serif" font-size="27" fill="#1a8067" font-weight="700">电驱1：后轮</text>
+<text x="1450" y="259" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#203242" font-weight="400">U1.11 / PA6 → P1.3</text>
+<text x="1450" y="307" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#203242" font-weight="400">U2.5 / PA8 → P1.2</text>
+<text x="1450" y="355" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#203242" font-weight="400">U1.12 / PA7 → P1.5</text>
+<text x="1450" y="403" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#203242" font-weight="400">U2.6 / PA9 → P1.6</text>
+<text x="1450" y="451" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#203242" font-weight="400">U2.1 / PB12 → P1.4</text>
+<text x="1450" y="499" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#203242" font-weight="400">P2.8 VM → +5V_SYS</text>
+<rect x="45" y="720" width="1340" height="450" fill="none" stroke="#596b79" stroke-width="2"/>
+<text x="53" y="748" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="700">控制脚</text>
+<polyline points="165,720 165,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="748" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="700">脚名</text>
+<polyline points="355,720 355,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="748" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="700">网络</text>
+<polyline points="715,720 715,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="748" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="700">输出脚</text>
+<polyline points="835,720 835,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="748" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="700">脚名</text>
+<polyline points="1025,720 1025,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="748" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="700">网络</text>
+<polyline points="45,770 1385,770" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="798" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P3.1</text>
+<polyline points="165,720 165,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="798" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">NC1</text>
+<polyline points="355,720 355,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="798" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">不接</text>
+<polyline points="715,720 715,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="798" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P4.8</text>
+<polyline points="835,720 835,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="798" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">VM</text>
+<polyline points="1025,720 1025,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="798" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">+5V_SYS</text>
+<polyline points="45,820 1385,820" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="848" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P3.2</text>
+<polyline points="165,720 165,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="848" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">AIN2</text>
+<polyline points="355,720 355,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="848" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">M_LF_IN2</text>
+<polyline points="715,720 715,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="848" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P4.7</text>
+<polyline points="835,720 835,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="848" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">NC3</text>
+<polyline points="1025,720 1025,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="848" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">不接</text>
+<polyline points="45,870 1385,870" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="898" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P3.3</text>
+<polyline points="165,720 165,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="898" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">AIN1</text>
+<polyline points="355,720 355,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="898" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">M_LF_IN1</text>
+<polyline points="715,720 715,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="898" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P4.6</text>
+<polyline points="835,720 835,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="898" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">GND2</text>
+<polyline points="1025,720 1025,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="898" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">GND</text>
+<polyline points="45,920 1385,920" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="948" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P3.4</text>
+<polyline points="165,720 165,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="948" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">STBY/nSLEEP</text>
+<polyline points="355,720 355,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="948" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">DRV_EN</text>
+<polyline points="715,720 715,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="948" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P4.5</text>
+<polyline points="835,720 835,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="948" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">AO1</text>
+<polyline points="1025,720 1025,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="948" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">M_LF_OUT1</text>
+<polyline points="45,970 1385,970" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="998" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P3.5</text>
+<polyline points="165,720 165,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="998" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">BIN1</text>
+<polyline points="355,720 355,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="998" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">M_RF_IN1</text>
+<polyline points="715,720 715,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="998" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P4.4</text>
+<polyline points="835,720 835,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="998" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">AO2</text>
+<polyline points="1025,720 1025,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="998" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">M_LF_OUT2</text>
+<polyline points="45,1020 1385,1020" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="1048" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P3.6</text>
+<polyline points="165,720 165,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="1048" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">BIN2</text>
+<polyline points="355,720 355,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="1048" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">M_RF_IN2</text>
+<polyline points="715,720 715,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="1048" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P4.3</text>
+<polyline points="835,720 835,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="1048" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">BO2</text>
+<polyline points="1025,720 1025,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="1048" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">M_RF_OUT2</text>
+<polyline points="45,1070 1385,1070" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="1098" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P3.7</text>
+<polyline points="165,720 165,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="1098" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">NC2</text>
+<polyline points="355,720 355,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="1098" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">不接</text>
+<polyline points="715,720 715,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="1098" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P4.2</text>
+<polyline points="835,720 835,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="1098" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">BO1</text>
+<polyline points="1025,720 1025,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="1098" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">M_RF_OUT1</text>
+<polyline points="45,1120 1385,1120" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="1148" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P3.8</text>
+<polyline points="165,720 165,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="173" y="1148" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">GND1</text>
+<polyline points="355,720 355,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="363" y="1148" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">GND</text>
+<polyline points="715,720 715,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="723" y="1148" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">P4.1</text>
+<polyline points="835,720 835,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="843" y="1148" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">GND3</text>
+<polyline points="1025,720 1025,1170" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="1148" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#203242" font-weight="400">GND</text>
+<text x="1450" y="757" font-family="Microsoft YaHei,sans-serif" font-size="27" fill="#1a8067" font-weight="700">电驱2：前轮</text>
+<text x="1450" y="829" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#203242" font-weight="400">U1.13 / PB0 → P3.3</text>
+<text x="1450" y="877" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#203242" font-weight="400">U2.7 / PA10 → P3.2</text>
+<text x="1450" y="925" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#203242" font-weight="400">U1.14 / PB1 → P3.5</text>
+<text x="1450" y="973" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#203242" font-weight="400">U2.8 / PA11 → P3.6</text>
+<text x="1450" y="1021" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#203242" font-weight="400">U2.1 / PB12 → P3.4</text>
+<text x="1450" y="1069" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#203242" font-weight="400">P4.8 VM → +5V_SYS</text>
+<rect x="45" y="1275" width="2250" height="270" fill="none" stroke="#596b79" stroke-width="2"/>
+<text x="53" y="1305" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="700">轮位</text>
+<polyline points="255,1275 255,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="263" y="1305" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="700">你的马达端子</text>
+<polyline points="535,1275 535,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="543" y="1305" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="700">端子1脚来自</text>
+<polyline points="915,1275 915,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="923" y="1305" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="700">端子2脚来自</text>
+<polyline points="1295,1275 1295,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1303" y="1305" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="700">板外接线</text>
+<polyline points="45,1329 2295,1329" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="1359" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">左前</text>
+<polyline points="255,1275 255,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="263" y="1359" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">JMAIN5</text>
+<polyline points="535,1275 535,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="543" y="1359" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">P4.5 AO1</text>
+<polyline points="915,1275 915,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="923" y="1359" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">P4.4 AO2</text>
+<polyline points="1295,1275 1295,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1303" y="1359" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">两根线分别接对应马达两个焊片</text>
+<polyline points="45,1383 2295,1383" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="1413" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">右前</text>
+<polyline points="255,1275 255,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="263" y="1413" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">JMAIN6</text>
+<polyline points="535,1275 535,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="543" y="1413" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">P4.2 BO1</text>
+<polyline points="915,1275 915,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="923" y="1413" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">P4.3 BO2</text>
+<polyline points="1295,1275 1295,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1303" y="1413" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">两根线分别接对应马达两个焊片</text>
+<polyline points="45,1437 2295,1437" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="1467" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">左后</text>
+<polyline points="255,1275 255,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="263" y="1467" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">JMAIN7</text>
+<polyline points="535,1275 535,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="543" y="1467" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">P2.5 AO1</text>
+<polyline points="915,1275 915,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="923" y="1467" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">P2.4 AO2</text>
+<polyline points="1295,1275 1295,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1303" y="1467" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">两根线分别接对应马达两个焊片</text>
+<polyline points="45,1491 2295,1491" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="1521" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">右后</text>
+<polyline points="255,1275 255,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="263" y="1521" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">JMAIN8</text>
+<polyline points="535,1275 535,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="543" y="1521" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">P2.2 BO1</text>
+<polyline points="915,1275 915,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="923" y="1521" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">P2.3 BO2</text>
+<polyline points="1295,1275 1295,1545" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1303" y="1521" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">两根线分别接对应马达两个焊片</text>
+<text x="45" y="1618" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">全部DRV GND脚接公共GND；每个马达的两根输出线不额外接电源或GND。NC位置不接电源、不接地。</text>
+<text x="45" y="1661" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">本版无外置使能下拉，PB12上电尽早置低再初始化；模块自身上下拉未核实前，上电状态不能保证。</text>
+</svg>

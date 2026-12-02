@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1880" height="1270" viewBox="0 0 1880 1270">
+<rect width="100%" height="100%" fill="white"/>
+<text x="45" y="61" font-family="Microsoft YaHei,sans-serif" font-size="36" font-weight="700" fill="#203444">② 电源树｜两块mini分别供逻辑和MG995</text>
+<text x="45" y="106" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#607181">依据用户提供的TT标识DC 3–9V；电机支路暂按2S直供，仍须确认红板、电池和电机电流。</text>
+<rect x="465" y="145" width="950" height="150" fill="white" stroke="#bd493e" stroke-width="2"/>
+<text x="481" y="184" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#bd493e">2S 18650 → 保护 / 保险 / 总开关 → JBAT</text>
+<text x="481" y="225" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">普通4.2V满充锂离子：标称7.4V，满电8.4V；电芯种类、保护板需核对</text>
+<text x="481" y="260" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">若用于要求遥控切电的比赛，官方继电器在此受控路径中按实物接线</text>
+<polyline points="940,295 940,350 315,350 315,405" fill="none" stroke="#bd493e" stroke-width="5"/>
+<polyline points="940,350 1565,350 1565,405" fill="none" stroke="#bd493e" stroke-width="5"/>
+<polyline points="940,350 940,405" fill="none" stroke="#bd493e" stroke-width="5"/>
+<circle cx="315" cy="350" r="5" stroke="#bd493e" stroke-width="2" fill="#bd493e"/>
+<circle cx="940" cy="350" r="5" stroke="#bd493e" stroke-width="2" fill="#bd493e"/>
+<circle cx="1565" cy="350" r="5" stroke="#bd493e" stroke-width="2" fill="#bd493e"/>
+<text x="990" y="331" font-family="Microsoft YaHei,sans-serif" font-size="24" font-weight="700" fill="#bd493e">VBAT_SW：受控电池正极</text>
+<rect x="65" y="405" width="500" height="215" fill="white" stroke="#bd493e" stroke-width="2"/>
+<text x="81" y="444" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#bd493e">两块DRV8833红板</text>
+<text x="81" y="485" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">VM ← VBAT_SW（不是5V稳压）</text>
+<text x="81" y="520" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">全部GND ← 公共地</text>
+<text x="81" y="555" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">不经过mini；每块带两个电机</text>
+<text x="81" y="590" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">红板电容耐压、针脚及热能力待确认</text>
+<rect x="690" y="405" width="500" height="215" fill="white" stroke="#246ba0" stroke-width="2"/>
+<text x="706" y="444" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#246ba0">mini①：逻辑电源</text>
+<text x="706" y="485" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">IN+ ← VBAT_SW；IN− ← GND</text>
+<text x="706" y="520" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">OUT+ → +5V_LOGIC（标称5V）</text>
+<text x="706" y="555" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">OUT− → GND</text>
+<text x="706" y="590" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">只供最小系统板与接收器</text>
+<rect x="1315" y="405" width="500" height="215" fill="white" stroke="#b46b1b" stroke-width="2"/>
+<text x="1331" y="444" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#b46b1b">mini②：MG995专用</text>
+<text x="1331" y="485" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">IN+ ← VBAT_SW；IN− ← GND</text>
+<text x="1331" y="520" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">OUT+ → VSERVO（标称5V）</text>
+<text x="1331" y="555" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">OUT− → GND</text>
+<text x="1331" y="590" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">5V标识不代表电流一定够用</text>
+<polyline points="315,620 315,720" fill="none" stroke="#bd493e" stroke-width="5"/>
+<polyline points="940,620 940,720" fill="none" stroke="#246ba0" stroke-width="5"/>
+<polyline points="1565,620 1565,720" fill="none" stroke="#b46b1b" stroke-width="5"/>
+<text x="338" y="667" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#bd493e">H桥输出，共4对线</text>
+<text x="965" y="668" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="700" fill="#246ba0">+5V_LOGIC</text>
+<text x="1585" y="668" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="700" fill="#b46b1b">VSERVO</text>
+<rect x="65" y="720" width="500" height="235" fill="white" stroke="#287966" stroke-width="2"/>
+<text x="81" y="759" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#287966">4×TT马达｜DC 3–9V</text>
+<text x="81" y="800" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">每个电机的两线只接同一个H桥</text>
+<text x="81" y="835" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">AO1/AO2 或 BO1/BO2</text>
+<text x="81" y="870" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">电机线不接公共地</text>
+<text x="81" y="905" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">逐轮低占空比检查方向、启动电流</text>
+<text x="81" y="940" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">限PWM不能代替过流/温升验证</text>
+<rect x="690" y="720" width="500" height="235" fill="white" stroke="#246ba0" stroke-width="2"/>
+<text x="706" y="759" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#246ba0">STM32板 → PS2接收器</text>
+<text x="706" y="800" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">+5V_LOGIC → 最小系统板5V</text>
+<text x="706" y="835" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">核心板3V3 → PS2 VCC</text>
+<text x="706" y="870" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">接收器须支持3.3V供电/信号</text>
+<text x="706" y="905" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">不要把2S原压接核心板5V/3V3</text>
+<text x="706" y="940" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">核对USB与外部5V的电源路径</text>
+<rect x="1315" y="720" width="500" height="235" fill="white" stroke="#b46b1b" stroke-width="2"/>
+<text x="1331" y="759" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#b46b1b">1×MG995｜三根线</text>
+<text x="1331" y="800" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">红线 → VSERVO</text>
+<text x="1331" y="835" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">棕/黑 → GND</text>
+<text x="1331" y="870" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">橙/黄 → SRV_PWM</text>
+<text x="1331" y="905" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">单独确认启动、动作和保持电流</text>
+<text x="1331" y="940" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">不经STM32、面包板或细线供电</text>
+<polyline points="90,1050 1790,1050" fill="none" stroke="#535d65" stroke-width="6"/>
+<text x="90" y="1026" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="700" fill="#535d65">GND：电池负极＋两mini的IN−/OUT−＋两DRV＋STM32＋PS2＋MG995，全部共网。</text>
+<text x="90" y="1103" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">两mini的OUT+彼此不接，也不接VBAT_SW。大电流回路短而宽，逻辑支路独立引回电源分配点。</text>
+<text x="45" y="1207" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#607181">若2S直供时驱动过热、VM过冲或电流超限，须改电机电压/驱动/限流方案，再重新分配电源。</text>
+<text x="45" y="1246" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#607181">2026-10-27 · 单MG995小车 · 布局/接线设计草案；未完成封装、ERC/DRC与实物验证。</text>
+</svg>

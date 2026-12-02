@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2300" height="1620" viewBox="0 0 2300 1620">
+<rect width="100%" height="100%" fill="white"/>
+<text x="38" y="54" font-family="Microsoft YaHei,sans-serif" font-size="34" fill="#203242" font-weight="700">05 R6 MINI按你的新符号连线：输入1负2正，输出3正4负</text>
+<text x="38" y="93" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#596b79" font-weight="400">JMAIN总电源口仍是1正2负；仅MINI的四个符号按本轮截图修改。所有GND共地，两个OUT+分开。</text>
+<rect x="140" y="240" width="350" height="280" fill="none" stroke="#17679e" stroke-width="2"/>
+<text x="154" y="277" font-family="Microsoft YaHei,sans-serif" font-size="25" fill="#17679e" font-weight="700">JMAIN1 输入符号</text>
+<text x="154" y="309" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#596b79" font-weight="400">按你新图的脚号</text>
+<rect x="840" y="180" width="580" height="430" fill="none" stroke="#1a8067" stroke-width="2"/>
+<text x="854" y="217" font-family="Microsoft YaHei,sans-serif" font-size="25" fill="#1a8067" font-weight="700">mini1 原有5V降压模块</text>
+<text x="854" y="249" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#596b79" font-weight="400">模块焊盘按IN/OUT的+/−识别</text>
+<rect x="1770" y="240" width="430" height="280" fill="none" stroke="#17679e" stroke-width="2"/>
+<text x="1784" y="277" font-family="Microsoft YaHei,sans-serif" font-size="25" fill="#17679e" font-weight="700">JMAIN2 输出符号</text>
+<text x="1784" y="309" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#596b79" font-weight="400">3/4脚须与绑定封装映射一致</text>
+<circle cx="490" cy="340" r="4" fill="#45515c"/>
+<text x="414.0" y="347" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#45515c" font-weight="400">1 IN−</text>
+<circle cx="840" cy="340" r="4" fill="#45515c"/>
+<text x="853" y="347" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#45515c" font-weight="400">IN−</text>
+<polyline points="490,340 840,340" fill="none" stroke="#45515c" stroke-width="3"/>
+<text x="580" y="326" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#45515c" font-weight="400">GND</text>
+<circle cx="490" cy="435" r="4" fill="#b74339"/>
+<text x="414.0" y="442" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">2 IN+</text>
+<circle cx="840" cy="435" r="4" fill="#b74339"/>
+<text x="853" y="442" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">IN+</text>
+<polyline points="490,435 840,435" fill="none" stroke="#b74339" stroke-width="3"/>
+<text x="580" y="421" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#b74339" font-weight="400">VBAT_SW</text>
+<circle cx="1420" cy="340" r="4" fill="#b74339"/>
+<text x="1341.0" y="347" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">OUT+</text>
+<circle cx="1770" cy="340" r="4" fill="#b74339"/>
+<text x="1783" y="347" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">3 OUT+</text>
+<polyline points="1420,340 1770,340" fill="none" stroke="#b74339" stroke-width="3"/>
+<text x="1510" y="326" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#b74339" font-weight="400">+5V_SYS</text>
+<circle cx="1420" cy="435" r="4" fill="#45515c"/>
+<text x="1341.0" y="442" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#45515c" font-weight="400">OUT−</text>
+<circle cx="1770" cy="435" r="4" fill="#45515c"/>
+<text x="1783" y="442" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#45515c" font-weight="400">4 OUT−</text>
+<polyline points="1420,435 1770,435" fill="none" stroke="#45515c" stroke-width="3"/>
+<text x="1510" y="421" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#45515c" font-weight="400">GND</text>
+<text x="850" y="552" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">该模块输出用途：STM32 U2.18 + 两电驱 P2.8/P4.8</text>
+<text x="140" y="680" font-family="Microsoft YaHei,sans-serif" font-size="25" fill="#b74339" font-weight="700">JMAIN1.1必须接GND；JMAIN1.2接VBAT_SW。</text>
+<rect x="140" y="880" width="350" height="280" fill="none" stroke="#17679e" stroke-width="2"/>
+<text x="154" y="917" font-family="Microsoft YaHei,sans-serif" font-size="25" fill="#17679e" font-weight="700">JMAIN3 输入符号</text>
+<text x="154" y="949" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#596b79" font-weight="400">按你新图的脚号</text>
+<rect x="840" y="820" width="580" height="430" fill="none" stroke="#1a8067" stroke-width="2"/>
+<text x="854" y="857" font-family="Microsoft YaHei,sans-serif" font-size="25" fill="#1a8067" font-weight="700">mini2 原有5V降压模块</text>
+<text x="854" y="889" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#596b79" font-weight="400">模块焊盘按IN/OUT的+/−识别</text>
+<rect x="1770" y="880" width="430" height="280" fill="none" stroke="#17679e" stroke-width="2"/>
+<text x="1784" y="917" font-family="Microsoft YaHei,sans-serif" font-size="25" fill="#17679e" font-weight="700">JMAIN4 输出符号</text>
+<text x="1784" y="949" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#596b79" font-weight="400">3/4脚须与绑定封装映射一致</text>
+<circle cx="490" cy="980" r="4" fill="#45515c"/>
+<text x="414.0" y="987" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#45515c" font-weight="400">1 IN−</text>
+<circle cx="840" cy="980" r="4" fill="#45515c"/>
+<text x="853" y="987" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#45515c" font-weight="400">IN−</text>
+<polyline points="490,980 840,980" fill="none" stroke="#45515c" stroke-width="3"/>
+<text x="580" y="966" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#45515c" font-weight="400">GND</text>
+<circle cx="490" cy="1075" r="4" fill="#b74339"/>
+<text x="414.0" y="1082" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">2 IN+</text>
+<circle cx="840" cy="1075" r="4" fill="#b74339"/>
+<text x="853" y="1082" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">IN+</text>
+<polyline points="490,1075 840,1075" fill="none" stroke="#b74339" stroke-width="3"/>
+<text x="580" y="1061" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#b74339" font-weight="400">VBAT_SW</text>
+<circle cx="1420" cy="980" r="4" fill="#b74339"/>
+<text x="1341.0" y="987" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">OUT+</text>
+<circle cx="1770" cy="980" r="4" fill="#b74339"/>
+<text x="1783" y="987" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">3 OUT+</text>
+<polyline points="1420,980 1770,980" fill="none" stroke="#b74339" stroke-width="3"/>
+<text x="1510" y="966" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#b74339" font-weight="400">VSERVO</text>
+<circle cx="1420" cy="1075" r="4" fill="#45515c"/>
+<text x="1341.0" y="1082" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#45515c" font-weight="400">OUT−</text>
+<circle cx="1770" cy="1075" r="4" fill="#45515c"/>
+<text x="1783" y="1082" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#45515c" font-weight="400">4 OUT−</text>
+<polyline points="1420,1075 1770,1075" fill="none" stroke="#45515c" stroke-width="3"/>
+<text x="1510" y="1061" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#45515c" font-weight="400">GND</text>
+<text x="850" y="1192" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#203242" font-weight="400">该模块输出用途：四个舵机JSG1～4的2脚</text>
+<text x="140" y="1320" font-family="Microsoft YaHei,sans-serif" font-size="25" fill="#b74339" font-weight="700">JMAIN3.1必须接GND；JMAIN3.2接VBAT_SW。</text>
+<text x="55" y="1414" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#b74339" font-weight="400">你图中JMAIN1的VBAT_SW需从1脚移到2脚；JMAIN3同样按1负2正连接。</text>
+<text x="55" y="1462" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#b74339" font-weight="400">若输出仍使用独立2P端子，检查符号3/4与封装焊盘1/2的映射；不要忽略编号不一致。</text>
+<text x="55" y="1510" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#b74339" font-weight="400">两MINI输出能力仍未确认；本轮只修正接线名称、极性与脚号，不能据此认定整车带载可用。</text>
+</svg>

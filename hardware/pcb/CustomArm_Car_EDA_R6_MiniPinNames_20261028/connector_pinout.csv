@@ -1,0 +1,37 @@
+﻿ref,pin,label,net,status
+JMAIN,1,terminal,VBAT_SW,user revised symbol numbering; footprint pads must match
+JMAIN,2,terminal,GND,user revised symbol numbering; footprint pads must match
+JMAIN1,1,IN−,GND,user revised symbol numbering; footprint pads must match
+JMAIN1,2,IN+,VBAT_SW,user revised symbol numbering; footprint pads must match
+JMAIN2,3,OUT+,+5V_SYS,user revised symbol numbering; footprint pads must match
+JMAIN2,4,OUT−,GND,user revised symbol numbering; footprint pads must match
+JMAIN3,1,IN−,GND,user revised symbol numbering; footprint pads must match
+JMAIN3,2,IN+,VBAT_SW,user revised symbol numbering; footprint pads must match
+JMAIN4,3,OUT+,VSERVO,user revised symbol numbering; footprint pads must match
+JMAIN4,4,OUT−,GND,user revised symbol numbering; footprint pads must match
+JMAIN5,1,terminal,M_LF_OUT1,user revised symbol numbering; footprint pads must match
+JMAIN5,2,terminal,M_LF_OUT2,user revised symbol numbering; footprint pads must match
+JMAIN6,1,terminal,M_RF_OUT1,user revised symbol numbering; footprint pads must match
+JMAIN6,2,terminal,M_RF_OUT2,user revised symbol numbering; footprint pads must match
+JMAIN7,1,terminal,M_LR_OUT1,user revised symbol numbering; footprint pads must match
+JMAIN7,2,terminal,M_LR_OUT2,user revised symbol numbering; footprint pads must match
+JMAIN8,1,terminal,M_RR_OUT1,user revised symbol numbering; footprint pads must match
+JMAIN8,2,terminal,M_RR_OUT2,user revised symbol numbering; footprint pads must match
+JSG1,1,G,GND,direct signal; 3.3V compatibility unverified
+JSG1,2,V,VSERVO,direct signal; 3.3V compatibility unverified
+JSG1,3,S,SRV1_PWM,direct signal; 3.3V compatibility unverified
+JSG2,1,G,GND,direct signal; 3.3V compatibility unverified
+JSG2,2,V,VSERVO,direct signal; 3.3V compatibility unverified
+JSG2,3,S,SRV2_PWM,direct signal; 3.3V compatibility unverified
+JSG3,1,G,GND,direct signal; 3.3V compatibility unverified
+JSG3,2,V,VSERVO,direct signal; 3.3V compatibility unverified
+JSG3,3,S,SRV3_PWM,direct signal; 3.3V compatibility unverified
+JSG4,1,G,GND,direct signal; 3.3V compatibility unverified
+JSG4,2,V,VSERVO,direct signal; 3.3V compatibility unverified
+JSG4,3,S,SRV4_PWM,direct signal; 3.3V compatibility unverified
+P5,1,CLK,PS2_CLK,user added PS2 1x6; receiver supply/order must match
+P5,2,CS / ATT,PS2_ATT,user added PS2 1x6; receiver supply/order must match
+P5,3,CMD,PS2_CMD,user added PS2 1x6; receiver supply/order must match
+P5,4,DAT,PS2_DAT,user added PS2 1x6; receiver supply/order must match
+P5,5,VCC,+3V3,user added PS2 1x6; receiver supply/order must match
+P5,6,GND,GND,user added PS2 1x6; receiver supply/order must match

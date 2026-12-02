@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2280" height="1540" viewBox="0 0 2280 1540">
+<rect width="100%" height="100%" fill="white"/>
+<text x="38" y="54" font-family="Microsoft YaHei,sans-serif" font-size="34" fill="#203242" font-weight="700">01 R6 只用截图现有器件：两个mini、四个降压接线口</text>
+<text x="38" y="93" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#596b79" font-weight="400">取消新增跳帽、电容、电阻、测试点和额外接口；保留现成模块自身已有的元件。此图不代表现有mini的输出能力已验证。</text>
+<rect x="45" y="150" width="2170" height="366" fill="none" stroke="#596b79" stroke-width="2"/>
+<text x="53" y="179" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="700">位号</text>
+<polyline points="255,150 255,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="263" y="179" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="700">一侧脚号/名称</text>
+<polyline points="505,150 505,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="513" y="179" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="700">该脚网络</text>
+<polyline points="775,150 775,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="783" y="179" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="700">另一侧脚号/名称</text>
+<polyline points="1025,150 1025,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="179" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="700">该脚网络</text>
+<polyline points="1295,150 1295,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1303" y="179" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="700">板外用途</text>
+<polyline points="45,211 2215,211" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="240" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">JMAIN</text>
+<polyline points="255,150 255,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="263" y="240" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">1 正极</text>
+<polyline points="505,150 505,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="513" y="240" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">VBAT_SW</text>
+<polyline points="775,150 775,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="783" y="240" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">2 负极</text>
+<polyline points="1025,150 1025,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="240" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">GND</text>
+<polyline points="1295,150 1295,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1303" y="240" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">继电器NO / 电池负极；该接口不变</text>
+<polyline points="45,272 2215,272" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="301" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">JMAIN1</text>
+<polyline points="255,150 255,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="263" y="301" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">1 IN−</text>
+<polyline points="505,150 505,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="513" y="301" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">GND</text>
+<polyline points="775,150 775,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="783" y="301" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">2 IN+</text>
+<polyline points="1025,150 1025,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="301" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">VBAT_SW</text>
+<polyline points="1295,150 1295,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1303" y="301" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">mini①输入：你当前VBAT_SW需要移到2脚</text>
+<polyline points="45,333 2215,333" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="362" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">JMAIN2</text>
+<polyline points="255,150 255,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="263" y="362" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">3 OUT+</text>
+<polyline points="505,150 505,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="513" y="362" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">+5V_SYS</text>
+<polyline points="775,150 775,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="783" y="362" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">4 OUT−</text>
+<polyline points="1025,150 1025,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="362" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">GND</text>
+<polyline points="1295,150 1295,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1303" y="362" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">mini①输出：供STM32的5V和两DRV的VM</text>
+<polyline points="45,394 2215,394" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="423" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">JMAIN3</text>
+<polyline points="255,150 255,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="263" y="423" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">1 IN−</text>
+<polyline points="505,150 505,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="513" y="423" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">GND</text>
+<polyline points="775,150 775,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="783" y="423" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">2 IN+</text>
+<polyline points="1025,150 1025,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="423" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">VBAT_SW</text>
+<polyline points="1295,150 1295,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1303" y="423" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">mini②输入：同样2脚接正极</text>
+<polyline points="45,455 2215,455" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="53" y="484" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">JMAIN4</text>
+<polyline points="255,150 255,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="263" y="484" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">3 OUT+</text>
+<polyline points="505,150 505,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="513" y="484" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">VSERVO</text>
+<polyline points="775,150 775,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="783" y="484" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">4 OUT−</text>
+<polyline points="1025,150 1025,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1033" y="484" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">GND</text>
+<polyline points="1295,150 1295,516" fill="none" stroke="#596b79" stroke-width="1"/>
+<text x="1303" y="484" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#203242" font-weight="400">mini②输出：四个舵机口2脚电源</text>
+<rect x="80" y="610" width="420" height="225" fill="none" stroke="#17679e" stroke-width="2"/>
+<text x="94" y="647" font-family="Microsoft YaHei,sans-serif" font-size="25" fill="#17679e" font-weight="700">mini①：原有5V黑板</text>
+<text x="94" y="679" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#596b79" font-weight="400">输入接JMAIN1，输出回JMAIN2</text>
+<circle cx="500" cy="710" r="4" fill="#b74339"/>
+<text x="421.0" y="717" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">OUT+</text>
+<circle cx="500" cy="785" r="4" fill="#45515c"/>
+<text x="421.0" y="792" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#45515c" font-weight="400">OUT−</text>
+<polyline points="500,710 1200,710" fill="none" stroke="#b74339" stroke-width="3"/>
+<text x="610" y="685" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#b74339" font-weight="400">+5V_SYS：直接连通，无跳帽</text>
+<rect x="1200" y="600" width="970" height="250" fill="none" stroke="#17679e" stroke-width="2"/>
+<text x="1214" y="637" font-family="Microsoft YaHei,sans-serif" font-size="25" fill="#17679e" font-weight="700">核心板与两块电驱共用mini①输出</text>
+<text x="1214" y="669" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#596b79" font-weight="400">STM32 U2.18（5V）；电驱 P2.8、P4.8（VM）</text>
+<circle cx="1200" cy="710" r="4" fill="#b74339"/>
+<text x="1213" y="717" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">电源输入</text>
+<circle cx="1200" cy="785" r="4" fill="#45515c"/>
+<text x="1213" y="792" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#45515c" font-weight="400">GND</text>
+<polyline points="500,785 1200,785" fill="none" stroke="#45515c" stroke-width="3"/>
+<text x="780" y="770" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#45515c" font-weight="400">GND</text>
+<rect x="80" y="980" width="420" height="225" fill="none" stroke="#9a570e" stroke-width="2"/>
+<text x="94" y="1017" font-family="Microsoft YaHei,sans-serif" font-size="25" fill="#9a570e" font-weight="700">mini②：原有5V黑板</text>
+<text x="94" y="1049" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#596b79" font-weight="400">输入接JMAIN3，输出回JMAIN4</text>
+<circle cx="500" cy="1080" r="4" fill="#b74339"/>
+<text x="421.0" y="1087" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">OUT+</text>
+<circle cx="500" cy="1155" r="4" fill="#45515c"/>
+<text x="421.0" y="1162" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#45515c" font-weight="400">OUT−</text>
+<polyline points="500,1080 1200,1080" fill="none" stroke="#b74339" stroke-width="3"/>
+<text x="620" y="1055" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#b74339" font-weight="400">VSERVO：只供四个舵机</text>
+<rect x="1200" y="970" width="970" height="250" fill="none" stroke="#9a570e" stroke-width="2"/>
+<text x="1214" y="1007" font-family="Microsoft YaHei,sans-serif" font-size="25" fill="#9a570e" font-weight="700">四个3P舵机口：JSG1～JSG4</text>
+<text x="1214" y="1039" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#596b79" font-weight="400">每口1=GND；2=VSERVO；3=对应PWM</text>
+<circle cx="1200" cy="1080" r="4" fill="#b74339"/>
+<text x="1213" y="1087" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">2脚电源</text>
+<circle cx="1200" cy="1155" r="4" fill="#45515c"/>
+<text x="1213" y="1162" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#45515c" font-weight="400">1脚GND</text>
+<polyline points="500,1155 1200,1155" fill="none" stroke="#45515c" stroke-width="3"/>
+<text x="780" y="1140" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#45515c" font-weight="400">GND</text>
+<text x="60" y="1343" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">两块mini的OUT+不能相连；其IN−、OUT−及所有GND共地。两个正输出即使都为5V，也用不同网络名。</text>
+<text x="60" y="1391" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">容量尚未确认：mini①需承受四TT启动及逻辑负载，mini②需承受两MG995＋两SG90峰值；若压降/发热则不能按此带载。</text>
+<text x="60" y="1439" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">本版没有新增板载电容/下拉；模块原有电容不拆。四电机/四舵机不得一起直接满载上电，先分路低负载验证。</text>
+</svg>

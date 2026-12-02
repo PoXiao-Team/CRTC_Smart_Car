@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1880" height="1390" viewBox="0 0 1880 1390">
+<rect width="100%" height="100%" fill="white"/>
+<text x="45" y="61" font-family="Microsoft YaHei,sans-serif" font-size="36" font-weight="700" fill="#203444">④ PS2与MG995｜电源、信号和接口针序</text>
+<text x="45" y="106" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#607181">仅一个MG995使用PB7；JPS2和JSG1的编号是新载板定义，接收器端按实际丝印配线。</text>
+<rect x="80" y="170" width="410" height="390" fill="white" stroke="#246ba0" stroke-width="2"/>
+<text x="96" y="209" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#246ba0">STM32最小系统板</text>
+<rect x="1130" y="170" width="630" height="390" fill="white" stroke="#246ba0" stroke-width="2"/>
+<text x="1146" y="209" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#246ba0">JPS2 → PS2接收器</text>
+<circle cx="490" cy="260" r="4" stroke="#535d65" stroke-width="2" fill="#535d65"/>
+<text x="422.0" y="266" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#535d65">GND</text>
+<circle cx="1130" cy="260" r="4" stroke="#535d65" stroke-width="2" fill="#535d65"/>
+<text x="1144" y="266" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#535d65">1 GND</text>
+<polyline points="490,260 1130,260" fill="none" stroke="#535d65" stroke-width="3"/>
+<text x="720" y="251" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#535d65">GND</text>
+<circle cx="490" cy="308" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="434.0" y="314" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">3V3</text>
+<circle cx="1130" cy="308" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="1144" y="314" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">2 VCC（支持3.3V）</text>
+<polyline points="490,308 1130,308" fill="none" stroke="#246ba0" stroke-width="3"/>
+<text x="720" y="299" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#246ba0">+3V3</text>
+<circle cx="490" cy="356" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="435.0" y="362" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">PB3</text>
+<circle cx="1130" cy="356" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="1144" y="362" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">3 ATT / CS</text>
+<polyline points="490,356 1130,356" fill="none" stroke="#246ba0" stroke-width="3"/>
+<text x="720" y="347" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#246ba0">PS2_ATT</text>
+<circle cx="490" cy="404" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="435.0" y="410" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">PB4</text>
+<circle cx="1130" cy="404" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="1144" y="410" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">4 CLK</text>
+<polyline points="490,404 1130,404" fill="none" stroke="#246ba0" stroke-width="3"/>
+<text x="720" y="395" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#246ba0">PS2_CLK</text>
+<circle cx="490" cy="452" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="435.0" y="458" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">PB5</text>
+<circle cx="1130" cy="452" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="1144" y="458" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">5 CMD</text>
+<polyline points="490,452 1130,452" fill="none" stroke="#246ba0" stroke-width="3"/>
+<text x="720" y="443" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#246ba0">PS2_CMD</text>
+<circle cx="490" cy="500" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="435.0" y="506" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">PB6</text>
+<circle cx="1130" cy="500" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="1144" y="506" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">6 DAT</text>
+<polyline points="490,500 1130,500" fill="none" stroke="#246ba0" stroke-width="3"/>
+<text x="720" y="491" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#246ba0">PS2_DAT</text>
+<text x="80" y="614" font-family="Microsoft YaHei,sans-serif" font-size="24" font-weight="400" fill="#607181">PB3/PB4须关闭JTAG并保留SWD；不要只因插头针数相同就直接插接。</text>
+<rect x="80" y="720" width="410" height="300" fill="white" stroke="#246ba0" stroke-width="2"/>
+<text x="96" y="759" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#246ba0">同一块STM32</text>
+<rect x="1270" y="720" width="490" height="300" fill="white" stroke="#b46b1b" stroke-width="2"/>
+<text x="1286" y="759" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#b46b1b">JSG1 → 单个MG995</text>
+<circle cx="490" cy="815" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="435.0" y="821" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">PB7</text>
+<circle cx="1270" cy="815" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="1284" y="821" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">3 S：橙/黄信号线</text>
+<polyline points="490,815 750,815" fill="none" stroke="#246ba0" stroke-width="3"/>
+<rect x="750" y="793" width="150" height="44" fill="white" stroke="#246ba0" stroke-width="2"/>
+<text x="767" y="820" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#246ba0">RS1 220Ω</text>
+<polyline points="900,815 1270,815" fill="none" stroke="#246ba0" stroke-width="3"/>
+<text x="530" y="785" font-family="Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#246ba0">SRV_PWM_MCU</text>
+<text x="995" y="787" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="700" fill="#246ba0">SRV_PWM</text>
+<circle cx="490" cy="950" r="4" stroke="#535d65" stroke-width="2" fill="#535d65"/>
+<text x="422.0" y="956" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#535d65">GND</text>
+<circle cx="1270" cy="950" r="4" stroke="#535d65" stroke-width="2" fill="#535d65"/>
+<text x="1284" y="956" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#535d65">1 G：棕/黑地线</text>
+<polyline points="490,950 1270,950" fill="none" stroke="#535d65" stroke-width="3"/>
+<polyline points="1010,815 1010,844" fill="none" stroke="#535d65" stroke-width="3"/>
+<rect x="990" y="844" width="40" height="68" fill="white" stroke="#535d65" stroke-width="2"/>
+<text x="1046" y="879" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#535d65">RPD1 10kΩ</text>
+<polyline points="1010,912 1010,950" fill="none" stroke="#535d65" stroke-width="3"/>
+<circle cx="1010" cy="815" r="5" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<circle cx="1010" cy="950" r="5" stroke="#535d65" stroke-width="2" fill="#535d65"/>
+<circle cx="1270" cy="883" r="4" stroke="#b46b1b" stroke-width="2" fill="#b46b1b"/>
+<text x="1284" y="889" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#b46b1b">2 V：红色电源线</text>
+<rect x="670" y="1080" width="450" height="100" fill="white" stroke="#b46b1b" stroke-width="2"/>
+<text x="686" y="1119" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#b46b1b">mini② OUT+ → VSERVO</text>
+<polyline points="1120,1120 1195,1120 1195,883 1270,883" fill="none" stroke="#b46b1b" stroke-width="4"/>
+<text x="1260" y="1083" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#b46b1b">CS：470–1000μF/10V＋100nF</text>
+<text x="1260" y="1124" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#607181">并在JSG1的V与G之间，注意极性。</text>
+<text x="80" y="1243" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">PB7为3.3V幅度PWM，需核对MG995输入兼容性；若不兼容，增设电平缓冲并更新原理图。</text>
+<text x="45" y="1327" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#607181">无圆点的线条交叉不连接；初按50Hz、约1500μs中位，脱开负载后再标定MG995行程。</text>
+<text x="45" y="1366" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#607181">2026-10-27 · 单MG995小车 · 布局/接线设计草案；未完成封装、ERC/DRC与实物验证。</text>
+</svg>

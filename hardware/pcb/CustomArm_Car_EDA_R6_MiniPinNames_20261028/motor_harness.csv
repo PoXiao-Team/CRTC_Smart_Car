@@ -1,0 +1,9 @@
+﻿wheel,driver,output,terminal,net
+左前,电驱2,P4.5 / AO1,JMAIN5.1,M_LF_OUT1
+左前,电驱2,P4.4 / AO2,JMAIN5.2,M_LF_OUT2
+右前,电驱2,P4.2 / BO1,JMAIN6.1,M_RF_OUT1
+右前,电驱2,P4.3 / BO2,JMAIN6.2,M_RF_OUT2
+左后,电驱1,P2.5 / AO1,JMAIN7.1,M_LR_OUT1
+左后,电驱1,P2.4 / AO2,JMAIN7.2,M_LR_OUT2
+右后,电驱1,P2.2 / BO1,JMAIN8.1,M_RR_OUT1
+右后,电驱1,P2.3 / BO2,JMAIN8.2,M_RR_OUT2

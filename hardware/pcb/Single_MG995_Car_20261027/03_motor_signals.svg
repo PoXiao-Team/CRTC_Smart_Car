@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1880" height="1400" viewBox="0 0 1880 1400">
+<rect width="100%" height="100%" fill="white"/>
+<text x="45" y="61" font-family="Microsoft YaHei,sans-serif" font-size="36" font-weight="700" fill="#203444">③ 新版电机接线｜DRV①管左侧，DRV②管右侧</text>
+<text x="45" y="106" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#607181">GPIO对应轮位保持原映射；红板A/B通道重分配。本图是电气展开图，板上实际位置看图①。</text>
+<rect x="70" y="175" width="430" height="1045" fill="white" stroke="#246ba0" stroke-width="2"/>
+<text x="86" y="214" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#246ba0">同一块STM32最小系统板</text>
+<text x="86" y="254" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#203444">以下按功能展开，不是排针顺序</text>
+<rect x="880" y="175" width="420" height="385" fill="white" stroke="#287966" stroke-width="2"/>
+<text x="896" y="214" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#287966">DRV①｜左侧两轮</text>
+<text x="896" y="254" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#203444">VM=VBAT_SW；全部GND共地</text>
+<circle cx="500" cy="320" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="445.0" y="326" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">PB0</text>
+<circle cx="880" cy="320" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="894" y="326" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">AIN1</text>
+<polyline points="500,320 880,320" fill="none" stroke="#246ba0" stroke-width="3"/>
+<text x="560" y="311" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#246ba0">M_LF_IN1</text>
+<circle cx="500" cy="365" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="430.03125" y="371" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">PA10</text>
+<circle cx="880" cy="365" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="894" y="371" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">AIN2</text>
+<polyline points="500,365 880,365" fill="none" stroke="#246ba0" stroke-width="3"/>
+<text x="560" y="356" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#246ba0">M_LF_IN2</text>
+<rect x="1530" y="292" width="285" height="95" fill="white" stroke="#287966" stroke-width="2"/>
+<text x="1546" y="331" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#287966">JM_LF｜左前TT</text>
+<circle cx="1300" cy="320" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="1238.0" y="326" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">AO1</text>
+<polyline points="1300,320 1530,320" fill="none" stroke="#287966" stroke-width="3"/>
+<text x="1330" y="311" font-family="Microsoft YaHei,sans-serif" font-size="19" font-weight="400" fill="#287966">M_LF_OUT1</text>
+<circle cx="1530" cy="320" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<circle cx="1300" cy="365" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="1238.0" y="371" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">AO2</text>
+<polyline points="1300,365 1530,365" fill="none" stroke="#287966" stroke-width="3"/>
+<text x="1330" y="356" font-family="Microsoft YaHei,sans-serif" font-size="19" font-weight="400" fill="#287966">M_LF_OUT2</text>
+<circle cx="1530" cy="365" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<circle cx="500" cy="430" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="443.03125" y="436" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">PA6</text>
+<circle cx="880" cy="430" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="894" y="436" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">BIN1</text>
+<polyline points="500,430 880,430" fill="none" stroke="#246ba0" stroke-width="3"/>
+<text x="560" y="421" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#246ba0">M_LR_IN1</text>
+<circle cx="500" cy="475" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="443.03125" y="481" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">PA8</text>
+<circle cx="880" cy="475" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="894" y="481" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">BIN2</text>
+<polyline points="500,475 880,475" fill="none" stroke="#246ba0" stroke-width="3"/>
+<text x="560" y="466" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#246ba0">M_LR_IN2</text>
+<rect x="1530" y="402" width="285" height="95" fill="white" stroke="#287966" stroke-width="2"/>
+<text x="1546" y="441" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#287966">JM_LR｜左后TT</text>
+<circle cx="1300" cy="430" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="1240.0" y="436" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">BO1</text>
+<polyline points="1300,430 1530,430" fill="none" stroke="#287966" stroke-width="3"/>
+<text x="1330" y="421" font-family="Microsoft YaHei,sans-serif" font-size="19" font-weight="400" fill="#287966">M_LR_OUT1</text>
+<circle cx="1530" cy="430" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<circle cx="1300" cy="475" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="1240.0" y="481" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">BO2</text>
+<polyline points="1300,475 1530,475" fill="none" stroke="#287966" stroke-width="3"/>
+<text x="1330" y="466" font-family="Microsoft YaHei,sans-serif" font-size="19" font-weight="400" fill="#287966">M_LR_OUT2</text>
+<circle cx="1530" cy="475" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<circle cx="880" cy="525" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="894" y="531" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">STBY/nSLEEP</text>
+<rect x="880" y="635" width="420" height="385" fill="white" stroke="#287966" stroke-width="2"/>
+<text x="896" y="674" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#287966">DRV②｜右侧两轮</text>
+<text x="896" y="714" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#203444">VM=VBAT_SW；全部GND共地</text>
+<circle cx="500" cy="780" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="445.0" y="786" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">PB1</text>
+<circle cx="880" cy="780" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="894" y="786" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">AIN1</text>
+<polyline points="500,780 880,780" fill="none" stroke="#246ba0" stroke-width="3"/>
+<text x="560" y="771" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#246ba0">M_RF_IN1</text>
+<circle cx="500" cy="825" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="430.03125" y="831" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">PA11</text>
+<circle cx="880" cy="825" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="894" y="831" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">AIN2</text>
+<polyline points="500,825 880,825" fill="none" stroke="#246ba0" stroke-width="3"/>
+<text x="560" y="816" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#246ba0">M_RF_IN2</text>
+<rect x="1530" y="752" width="285" height="95" fill="white" stroke="#287966" stroke-width="2"/>
+<text x="1546" y="791" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#287966">JM_RF｜右前TT</text>
+<circle cx="1300" cy="780" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="1238.0" y="786" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">AO1</text>
+<polyline points="1300,780 1530,780" fill="none" stroke="#287966" stroke-width="3"/>
+<text x="1330" y="771" font-family="Microsoft YaHei,sans-serif" font-size="19" font-weight="400" fill="#287966">M_RF_OUT1</text>
+<circle cx="1530" cy="780" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<circle cx="1300" cy="825" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="1238.0" y="831" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">AO2</text>
+<polyline points="1300,825 1530,825" fill="none" stroke="#287966" stroke-width="3"/>
+<text x="1330" y="816" font-family="Microsoft YaHei,sans-serif" font-size="19" font-weight="400" fill="#287966">M_RF_OUT2</text>
+<circle cx="1530" cy="825" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<circle cx="500" cy="890" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="443.03125" y="896" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">PA7</text>
+<circle cx="880" cy="890" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="894" y="896" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">BIN1</text>
+<polyline points="500,890 880,890" fill="none" stroke="#246ba0" stroke-width="3"/>
+<text x="560" y="881" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#246ba0">M_RR_IN1</text>
+<circle cx="500" cy="935" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="443.03125" y="941" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">PA9</text>
+<circle cx="880" cy="935" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="894" y="941" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">BIN2</text>
+<polyline points="500,935 880,935" fill="none" stroke="#246ba0" stroke-width="3"/>
+<text x="560" y="926" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#246ba0">M_RR_IN2</text>
+<rect x="1530" y="862" width="285" height="95" fill="white" stroke="#287966" stroke-width="2"/>
+<text x="1546" y="901" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#287966">JM_RR｜右后TT</text>
+<circle cx="1300" cy="890" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="1240.0" y="896" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">BO1</text>
+<polyline points="1300,890 1530,890" fill="none" stroke="#287966" stroke-width="3"/>
+<text x="1330" y="881" font-family="Microsoft YaHei,sans-serif" font-size="19" font-weight="400" fill="#287966">M_RR_OUT1</text>
+<circle cx="1530" cy="890" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<circle cx="1300" cy="935" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="1240.0" y="941" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">BO2</text>
+<polyline points="1300,935 1530,935" fill="none" stroke="#287966" stroke-width="3"/>
+<text x="1330" y="926" font-family="Microsoft YaHei,sans-serif" font-size="19" font-weight="400" fill="#287966">M_RR_OUT2</text>
+<circle cx="1530" cy="935" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<circle cx="880" cy="985" r="4" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="894" y="991" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#287966">STBY/nSLEEP</text>
+<circle cx="500" cy="1140" r="4" stroke="#246ba0" stroke-width="2" fill="#246ba0"/>
+<text x="432.0" y="1146" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#246ba0">PB12</text>
+<polyline points="500,1140 785,1140 785,525 880,525" fill="none" stroke="#287966" stroke-width="3"/>
+<polyline points="785,985 880,985" fill="none" stroke="#287966" stroke-width="3"/>
+<circle cx="785" cy="985" r="5" stroke="#287966" stroke-width="2" fill="#287966"/>
+<text x="540" y="1125" font-family="Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#287966">DRV_EN</text>
+<text x="920" y="1104" font-family="Microsoft YaHei,sans-serif" font-size="24" font-weight="400" fill="#287966">REN：DRV_EN → 10kΩ → GND</text>
+<text x="920" y="1142" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#607181">复位时保持休眠；须核对红板板载使能电路。</text>
+<text x="70" y="1274" font-family="Microsoft YaHei,sans-serif" font-size="24" font-weight="400" fill="#203444">电机输出是两根H桥线，均不接GND。旧车个别电机的换线/反号不能直接套用于这辆新车。</text>
+<text x="45" y="1337" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#607181">导线交叉无圆点表示不相连；框边引脚为功能顺序，不能据此画模块封装。</text>
+<text x="45" y="1376" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#607181">2026-10-27 · 单MG995小车 · 布局/接线设计草案；未完成封装、ERC/DRC与实物验证。</text>
+</svg>

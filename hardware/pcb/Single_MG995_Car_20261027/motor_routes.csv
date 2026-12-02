@@ -1,0 +1,5 @@
+﻿wheel,driver,channel,IN1,IN2,connector,edge,path,harness
+左前,UDRV1,A,PB0,PA10,JM_LF,左边缘偏前,驱动AO1/AO2,端子1/2→该TT两根线；沿同侧底盘固定
+左后,UDRV1,B,PA6,PA8,JM_LR,左边缘偏后,驱动BO1/BO2,端子1/2→该TT两根线；沿同侧底盘固定
+右前,UDRV2,A,PB1,PA11,JM_RF,右边缘偏前,驱动AO1/AO2,端子1/2→该TT两根线；沿同侧底盘固定
+右后,UDRV2,B,PA7,PA9,JM_RR,右边缘偏后,驱动BO1/BO2,端子1/2→该TT两根线；沿同侧底盘固定

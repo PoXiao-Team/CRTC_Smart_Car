@@ -1,0 +1,6 @@
+﻿ref,item,quantity,note
+"U1,U2",核心板两条1x20排母,2,单排2.54；双排中心距候选15.24mm待实测
+"P1,P2,P3,P4",两电驱四条1x8排母,4,单排2.54；双排中心距候选15.24mm待实测
+"JMAIN,JMAIN1,JMAIN2,JMAIN3,JMAIN4,JMAIN5,JMAIN6,JMAIN7,JMAIN8",2P螺钉端子,9,针距5.00或5.08均可，实物与关联封装匹配
+"JSG1,JSG2,JSG3,JSG4",舵机3P插座/排针,4,1GND/2VSERVO/3PWM；载流与原插头匹配
+P5,PS2接收器1x6排母,1,2.54mm；1CLK/2CS/3CMD/4DAT/5VCC/6GND；接收器支持3.3V才用此供电

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1490" viewBox="0 0 1900 1490">
+<rect width="100%" height="100%" fill="white"/>
+<text x="45" y="61" font-family="Microsoft YaHei,sans-serif" font-size="36" font-weight="700" fill="#203444">⑤ 整车电机线束｜四轮各接同侧端子，不跨过核心板</text>
+<text x="45" y="106" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#607181">车头朝上；车架/车轮位置只表达相对关系，不是用户底盘的测量图。PCB目标80×80mm。</text>
+<rect x="405" y="200" width="1090" height="1070" fill="#f3f6f9" stroke="#607181" stroke-width="2" stroke-dasharray="10 7"/>
+<text x="820" y="176" font-family="Microsoft YaHei,sans-serif" font-size="31" font-weight="700" fill="#203444">车头 ↑</text>
+<rect x="550" y="340" width="800" height="800" fill="#eef6f2" stroke="#287966" stroke-width="4"/>
+<text x="775" y="387" font-family="Microsoft YaHei,sans-serif" font-size="30" font-weight="700" fill="#287966">80×80mm PCB</text>
+<text x="700" y="428" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#607181">下列虚线：板内输出铜线规划</text>
+<rect x="825" y="470" width="250" height="570" fill="white" stroke="#246ba0" stroke-width="2"/>
+<text x="841" y="509" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#246ba0">STM32</text>
+<text x="841" y="550" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">最小系统板</text>
+<text x="841" y="585" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444"></text>
+<text x="841" y="620" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">电机动力线</text>
+<text x="841" y="655" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">沿两侧出板</text>
+<text x="841" y="690" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444"></text>
+<text x="841" y="725" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">板外线不跨过</text>
+<text x="841" y="760" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#203444">核心板上方</text>
+<rect x="610" y="650" width="180" height="220" fill="white" stroke="#287966" stroke-width="2"/>
+<text x="626" y="689" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#287966">DRV① 左</text>
+<text x="626" y="728" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#203444">A → 左前</text>
+<text x="626" y="763" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#203444">B → 左后</text>
+<text x="626" y="798" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#203444"></text>
+<text x="626" y="833" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#203444">输出侧朝左</text>
+<rect x="1110" y="650" width="180" height="220" fill="white" stroke="#287966" stroke-width="2"/>
+<text x="1126" y="689" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#287966">DRV② 右</text>
+<text x="1126" y="728" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#203444">A → 右前</text>
+<text x="1126" y="763" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#203444">B → 右后</text>
+<text x="1126" y="798" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#203444"></text>
+<text x="1126" y="833" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#203444">输出侧朝右</text>
+<rect x="65" y="440" width="270" height="155" fill="#f3f6f9" stroke="#287966" stroke-width="2"/>
+<text x="81" y="479" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#287966">左前 TT＋车轮</text>
+<text x="81" y="519" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#203444">两根电机引线</text>
+<text x="81" y="554" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#203444">避开轮胎与转动件</text>
+<polyline points="550,586 455,586 455,512 335,512" fill="none" stroke="#287966" stroke-width="4"/>
+<polyline points="610,696 590,696 590,586 550,586" fill="none" stroke="#287966" stroke-width="3" stroke-dasharray="10 8"/>
+<polyline points="550,594 455,594 455,520 335,520" fill="none" stroke="#287966" stroke-width="4"/>
+<polyline points="610,704 590,704 590,594 550,594" fill="none" stroke="#287966" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="550" cy="590" r="9" stroke="#287966" stroke-width="3" fill="white"/>
+<text x="570" y="572" font-family="Microsoft YaHei,sans-serif" font-size="24" font-weight="700" fill="#287966">JM_LF</text>
+<text x="346" y="630" font-family="Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#287966">两根线</text>
+<rect x="65" y="1000" width="270" height="155" fill="#f3f6f9" stroke="#287966" stroke-width="2"/>
+<text x="81" y="1039" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#287966">左后 TT＋车轮</text>
+<text x="81" y="1079" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#203444">两根电机引线</text>
+<text x="81" y="1114" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#203444">避开轮胎与转动件</text>
+<polyline points="550,976 455,976 455,1072 335,1072" fill="none" stroke="#287966" stroke-width="4"/>
+<polyline points="610,806 590,806 590,976 550,976" fill="none" stroke="#287966" stroke-width="3" stroke-dasharray="10 8"/>
+<polyline points="550,984 455,984 455,1080 335,1080" fill="none" stroke="#287966" stroke-width="4"/>
+<polyline points="610,814 590,814 590,984 550,984" fill="none" stroke="#287966" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="550" cy="980" r="9" stroke="#287966" stroke-width="3" fill="white"/>
+<text x="570" y="962" font-family="Microsoft YaHei,sans-serif" font-size="24" font-weight="700" fill="#287966">JM_LR</text>
+<text x="346" y="1020" font-family="Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#287966">两根线</text>
+<rect x="1565" y="440" width="270" height="155" fill="#f3f6f9" stroke="#287966" stroke-width="2"/>
+<text x="1581" y="479" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#287966">右前 TT＋车轮</text>
+<text x="1581" y="519" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#203444">两根电机引线</text>
+<text x="1581" y="554" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#203444">避开轮胎与转动件</text>
+<polyline points="1350,586 1450,586 1450,512 1565,512" fill="none" stroke="#287966" stroke-width="4"/>
+<polyline points="1290,696 1315,696 1315,586 1350,586" fill="none" stroke="#287966" stroke-width="3" stroke-dasharray="10 8"/>
+<polyline points="1350,594 1450,594 1450,520 1565,520" fill="none" stroke="#287966" stroke-width="4"/>
+<polyline points="1290,704 1315,704 1315,594 1350,594" fill="none" stroke="#287966" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="1350" cy="590" r="9" stroke="#287966" stroke-width="3" fill="white"/>
+<text x="1212" y="572" font-family="Microsoft YaHei,sans-serif" font-size="24" font-weight="700" fill="#287966">JM_RF</text>
+<text x="1468" y="630" font-family="Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#287966">两根线</text>
+<rect x="1565" y="1000" width="270" height="155" fill="#f3f6f9" stroke="#287966" stroke-width="2"/>
+<text x="1581" y="1039" font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="700" fill="#287966">右后 TT＋车轮</text>
+<text x="1581" y="1079" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#203444">两根电机引线</text>
+<text x="1581" y="1114" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#203444">避开轮胎与转动件</text>
+<polyline points="1350,976 1450,976 1450,1072 1565,1072" fill="none" stroke="#287966" stroke-width="4"/>
+<polyline points="1290,806 1315,806 1315,976 1350,976" fill="none" stroke="#287966" stroke-width="3" stroke-dasharray="10 8"/>
+<polyline points="1350,984 1450,984 1450,1080 1565,1080" fill="none" stroke="#287966" stroke-width="4"/>
+<polyline points="1290,814 1315,814 1315,984 1350,984" fill="none" stroke="#287966" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="1350" cy="980" r="9" stroke="#287966" stroke-width="3" fill="white"/>
+<text x="1212" y="962" font-family="Microsoft YaHei,sans-serif" font-size="24" font-weight="700" fill="#287966">JM_RR</text>
+<text x="1468" y="1020" font-family="Microsoft YaHei,sans-serif" font-size="20" font-weight="400" fill="#287966">两根线</text>
+<text x="700" y="1200" font-family="Microsoft YaHei,sans-serif" font-size="25" font-weight="700" fill="#203444">四个端子的开口朝对应板外侧。</text>
+<text x="510" y="1253" font-family="Microsoft YaHei,sans-serif" font-size="23" font-weight="400" fill="#607181">实线：板外两根电机线  /  虚线：板内两条输出铜线规划</text>
+<text x="80" y="1354" font-family="Microsoft YaHei,sans-serif" font-size="24" font-weight="400" fill="#203444">线束固定在底盘上，保留插拔检修余量；每个电机的两根线成对敷设，避开轮胎、轴和夹点。</text>
+<text x="45" y="1427" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="400" fill="#607181">电机只接同一路H桥的两个输出；四个电机不能共用一根所谓“负极线”。</text>
+<text x="45" y="1466" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="400" fill="#607181">2026-10-27 · 单MG995小车 · 布局/接线设计草案；未完成封装、ERC/DRC与实物验证。</text>
+</svg>

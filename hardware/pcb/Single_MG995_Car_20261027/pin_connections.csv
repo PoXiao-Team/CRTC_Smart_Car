@@ -1,0 +1,100 @@
+﻿ref,pin,net,note
+JBAT,1,VBAT_SW,外部保护/保险/总开关之后的2S电池正极；不是稳压5V
+JBAT,2,GND,
+JPWR_L,1,VBAT_SW,到mini IN+
+JPWR_L,2,GND,到mini IN−
+JPWR_L,3,+5V_LOGIC,由mini OUT+返回
+JPWR_L,4,GND,由mini OUT−返回
+JPWR_S,1,VBAT_SW,到mini IN+
+JPWR_S,2,GND,到mini IN−
+JPWR_S,3,VSERVO,由mini OUT+返回
+JPWR_S,4,GND,由mini OUT−返回
+UMCU,5V,+5V_LOGIC,最小系统板输入，不是裸芯片VDD
+UMCU,3V3,+3V3,核心板板载稳压输出，只供支持3.3V的PS2
+UMCU,GND(all),GND,所有实际GND脚接地；不经核心板走动力回流
+UMCU,PB0,M_LF_IN1,
+UDRV1,AIN1,M_LF_IN1,
+UMCU,PA10,M_LF_IN2,
+UDRV1,AIN2,M_LF_IN2,
+UDRV1,AO1,M_LF_OUT1,
+JM_LF,1,M_LF_OUT1,左前电机线1；新车需逐轮确认方向
+UDRV1,AO2,M_LF_OUT2,
+JM_LF,2,M_LF_OUT2,左前电机线2；新车需逐轮确认方向
+UMCU,PA6,M_LR_IN1,
+UDRV1,BIN1,M_LR_IN1,
+UMCU,PA8,M_LR_IN2,
+UDRV1,BIN2,M_LR_IN2,
+UDRV1,BO1,M_LR_OUT1,
+JM_LR,1,M_LR_OUT1,左后电机线1；新车需逐轮确认方向
+UDRV1,BO2,M_LR_OUT2,
+JM_LR,2,M_LR_OUT2,左后电机线2；新车需逐轮确认方向
+UMCU,PB1,M_RF_IN1,
+UDRV2,AIN1,M_RF_IN1,
+UMCU,PA11,M_RF_IN2,
+UDRV2,AIN2,M_RF_IN2,
+UDRV2,AO1,M_RF_OUT1,
+JM_RF,1,M_RF_OUT1,右前电机线1；新车需逐轮确认方向
+UDRV2,AO2,M_RF_OUT2,
+JM_RF,2,M_RF_OUT2,右前电机线2；新车需逐轮确认方向
+UMCU,PA7,M_RR_IN1,
+UDRV2,BIN1,M_RR_IN1,
+UMCU,PA9,M_RR_IN2,
+UDRV2,BIN2,M_RR_IN2,
+UDRV2,BO1,M_RR_OUT1,
+JM_RR,1,M_RR_OUT1,右后电机线1；新车需逐轮确认方向
+UDRV2,BO2,M_RR_OUT2,
+JM_RR,2,M_RR_OUT2,右后电机线2；新车需逐轮确认方向
+UDRV1,VM,VBAT_SW,本版电机直供2S；红板电压/电流/热能力待确认
+UDRV1,GND(all),GND,全部GND接动力回流
+UDRV1,STBY/nSLEEP,DRV_EN,确认实物脚及其上拉/下拉电路
+UDRV2,VM,VBAT_SW,本版电机直供2S；红板电压/电流/热能力待确认
+UDRV2,GND(all),GND,全部GND接动力回流
+UDRV2,STBY/nSLEEP,DRV_EN,确认实物脚及其上拉/下拉电路
+UMCU,PB12,DRV_EN,
+REN,1,DRV_EN,10kΩ；使能下拉，确认模块无强上拉冲突
+REN,2,GND,
+JPS2,1,GND,新载板自定义针序；接收器端按丝印接
+JPS2,2,+3V3,新载板自定义针序；接收器端按丝印接
+JPS2,3,PS2_ATT,新载板自定义针序；接收器端按丝印接
+JPS2,4,PS2_CLK,新载板自定义针序；接收器端按丝印接
+JPS2,5,PS2_CMD,新载板自定义针序；接收器端按丝印接
+JPS2,6,PS2_DAT,新载板自定义针序；接收器端按丝印接
+UMCU,PB3,PS2_ATT,
+UMCU,PB4,PS2_CLK,
+UMCU,PB5,PS2_CMD,
+UMCU,PB6,PS2_DAT,
+UMCU,PB7,SRV_PWM_MCU,TIM4 CH2；先按50Hz规划，行程重新标定
+RS1,1,SRV_PWM_MCU,220Ω初值
+RS1,2,SRV_PWM,220Ω初值
+RPD1,1,SRV_PWM,10kΩ；信号下拉，不能代替舵机断电
+RPD1,2,GND,
+JSG1,1,GND,G/V/S自定义针序；匹配插头方向及电流能力
+JSG1,2,VSERVO,G/V/S自定义针序；匹配插头方向及电流能力
+JSG1,3,SRV_PWM,G/V/S自定义针序；匹配插头方向及电流能力
+CIN,1,VBAT_SW,220–470μF/16V；1=电解正极、2=负极；初值，依模块稳定性和浪涌核对
+CIN,2,GND,
+CIN_HF,1,VBAT_SW,100nF；电池网≥25V，5V网≥10V
+CIN_HF,2,GND,
+CM1,1,VBAT_SW,220–470μF/16V，紧贴UDRV1；1=电解正极、2=负极；初值，依模块稳定性和浪涌核对
+CM1,2,GND,
+CM1_HF,1,VBAT_SW,100nF；电池网≥25V，5V网≥10V
+CM1_HF,2,GND,
+CM2,1,VBAT_SW,220–470μF/16V，紧贴UDRV2；1=电解正极、2=负极；初值，依模块稳定性和浪涌核对
+CM2,2,GND,
+CM2_HF,1,VBAT_SW,100nF；电池网≥25V，5V网≥10V
+CM2_HF,2,GND,
+CL,1,+5V_LOGIC,47–100μF/10V；1=电解正极、2=负极；初值，依模块稳定性和浪涌核对
+CL,2,GND,
+CL_HF,1,+5V_LOGIC,100nF；电池网≥25V，5V网≥10V
+CL_HF,2,GND,
+CS,1,VSERVO,470–1000μF/10V，靠JSG1；1=电解正极、2=负极；初值，依模块稳定性和浪涌核对
+CS,2,GND,
+CS_HF,1,VSERVO,100nF；电池网≥25V，5V网≥10V
+CS_HF,2,GND,
+CPS2,1,+3V3,100nF，靠JPS2
+CPS2,2,GND,
+TP_VBAT_SW,1,VBAT_SW,测试点，不能作为动力接线口
+TP_5V_LOGIC,1,+5V_LOGIC,测试点，不能作为动力接线口
+TP_VSERVO,1,VSERVO,测试点，不能作为动力接线口
+TP_3V3,1,+3V3,测试点，不能作为动力接线口
+TP_GND,1,GND,测试点，不能作为动力接线口

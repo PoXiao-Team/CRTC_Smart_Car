@@ -1,0 +1,96 @@
+{
+  "firmware_sha256": "1ed9ea44a13a8638319daf4d6bffc07db0eb346bc17aad2ac21925c6db96f596",
+  "engine": "Unicorn ARM Cortex-M3",
+  "state_abi": {
+    "mg995_us": [
+      0,
+      2
+    ],
+    "sg90_us": [
+      2,
+      2
+    ],
+    "motor_pwm_us": [
+      4,
+      2
+    ],
+    "motion": [
+      6,
+      1
+    ],
+    "ready": [
+      7,
+      1
+    ],
+    "neutral_frames": [
+      8,
+      1
+    ]
+  },
+  "groups": [
+    {
+      "name": "F103C8 vector table and RAM stack range",
+      "cases": 3,
+      "passed": true
+    },
+    {
+      "name": "Startup requires released controls; unused buttons are ignored",
+      "cases": 14,
+      "passed": true
+    },
+    {
+      "name": "All direction/rotation/speed/servo/unused-button combinations",
+      "cases": 65536,
+      "passed": true
+    },
+    {
+      "name": "Held buttons saturate; both axes work; integer boundary recovery",
+      "cases": 656,
+      "passed": true
+    },
+    {
+      "name": "MG995 full-span up/down jog; release and opposing buttons hold position",
+      "cases": 680,
+      "passed": true
+    },
+    {
+      "name": "Invalid data stops immediately; no automatic motion on reconnect",
+      "cases": 25,
+      "passed": true
+    },
+    {
+      "name": "Digital/analog/pressure frames, truncation, corruption and stuck DAT",
+      "cases": 833,
+      "passed": true
+    },
+    {
+      "name": "Original motor patterns preserved, atomic writes, adjacent pins untouched",
+      "cases": 44,
+      "passed": true
+    },
+    {
+      "name": "TIM3 1 MHz delay handles wraparound and never changes SysTick",
+      "cases": 5,
+      "passed": true
+    },
+    {
+      "name": "PWM boot: motor off, configured starts, 50 Hz, unchanged output pins",
+      "cases": 8,
+      "passed": true
+    },
+    {
+      "name": "Actual PS2 bit-bang polling reads exactly 5/9/21 bytes",
+      "cases": 3,
+      "passed": true
+    }
+  ],
+  "groups_passed": 11,
+  "cases_passed": 67807,
+  "elapsed_seconds": 3.028,
+  "hardware_tested": false,
+  "limits": [
+    "No real RF disconnect or frozen-receiver validation",
+    "No real timer waveform, motor, servo, load or mechanical validation",
+    "No full RTOS interrupt scheduling simulation"
+  ]
+}

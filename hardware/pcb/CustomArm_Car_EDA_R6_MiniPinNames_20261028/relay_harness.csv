@@ -1,0 +1,7 @@
+﻿endpoint,net
+继电器NO,JMAIN.1 / VBAT_SW
+电池负极,JMAIN.2 / GND
+继电器V-,GND
+继电器V+,切断前电池正极
+继电器COM,切断前电池正极
+继电器NC,不接

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1190" viewBox="0 0 1900 1190">
+<rect width="100%" height="100%" fill="white"/>
+<text x="38" y="54" font-family="Microsoft YaHei,sans-serif" font-size="34" fill="#203242" font-weight="700">06 补上P5：PS2六根线按你截图的脚序连接</text>
+<text x="38" y="93" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#596b79" font-weight="400">1CLK、2CS、3CMD、4DAT、5VCC、6GND；CS与之前的ATT是同一片选信号，不能误接成时钟。</text>
+<rect x="70" y="160" width="480" height="770" fill="none" stroke="#17679e" stroke-width="2"/>
+<text x="84" y="197" font-family="Microsoft YaHei,sans-serif" font-size="25" fill="#17679e" font-weight="700">STM32核心板 U2排母</text>
+<text x="84" y="229" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#596b79" font-weight="400">PB3/PB4关闭JTAG，保留SWD</text>
+<rect x="1190" y="160" width="620" height="770" fill="none" stroke="#1a8067" stroke-width="2"/>
+<text x="1204" y="197" font-family="Microsoft YaHei,sans-serif" font-size="25" fill="#1a8067" font-weight="700">P5：2.54mm 1×6排母</text>
+<text x="1204" y="229" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#596b79" font-weight="400">接收器VCC须支持3.3V，原生脚序核对</text>
+<circle cx="550" cy="310" r="4" fill="#17679e"/>
+<text x="410.0" y="317" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#17679e" font-weight="400">U2.12 / PB4</text>
+<circle cx="1190" cy="310" r="4" fill="#17679e"/>
+<text x="1203" y="317" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#17679e" font-weight="400">1  CLK</text>
+<polyline points="550,310 1190,310" fill="none" stroke="#17679e" stroke-width="3"/>
+<text x="760" y="295" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#17679e" font-weight="400">PS2_CLK</text>
+<circle cx="550" cy="410" r="4" fill="#17679e"/>
+<text x="410.0" y="417" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#17679e" font-weight="400">U2.11 / PB3</text>
+<circle cx="1190" cy="410" r="4" fill="#17679e"/>
+<text x="1203" y="417" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#17679e" font-weight="400">2  CS / ATT</text>
+<polyline points="550,410 1190,410" fill="none" stroke="#17679e" stroke-width="3"/>
+<text x="760" y="395" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#17679e" font-weight="400">PS2_ATT</text>
+<circle cx="550" cy="510" r="4" fill="#17679e"/>
+<text x="410.0" y="517" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#17679e" font-weight="400">U2.13 / PB5</text>
+<circle cx="1190" cy="510" r="4" fill="#17679e"/>
+<text x="1203" y="517" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#17679e" font-weight="400">3  CMD</text>
+<polyline points="550,510 1190,510" fill="none" stroke="#17679e" stroke-width="3"/>
+<text x="760" y="495" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#17679e" font-weight="400">PS2_CMD</text>
+<circle cx="550" cy="610" r="4" fill="#17679e"/>
+<text x="410.0" y="617" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#17679e" font-weight="400">U2.14 / PB6</text>
+<circle cx="1190" cy="610" r="4" fill="#17679e"/>
+<text x="1203" y="617" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#17679e" font-weight="400">4  DAT</text>
+<polyline points="550,610 1190,610" fill="none" stroke="#17679e" stroke-width="3"/>
+<text x="760" y="595" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#17679e" font-weight="400">PS2_DAT</text>
+<circle cx="550" cy="710" r="4" fill="#b74339"/>
+<text x="409.0" y="717" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">U2.20 / 3V3</text>
+<circle cx="1190" cy="710" r="4" fill="#b74339"/>
+<text x="1203" y="717" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#b74339" font-weight="400">5  VCC</text>
+<polyline points="550,710 1190,710" fill="none" stroke="#b74339" stroke-width="3"/>
+<text x="760" y="695" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#b74339" font-weight="400">+3V3</text>
+<circle cx="550" cy="810" r="4" fill="#45515c"/>
+<text x="397.0" y="817" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#45515c" font-weight="400">U2.19 / GND</text>
+<circle cx="1190" cy="810" r="4" fill="#45515c"/>
+<text x="1203" y="817" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#45515c" font-weight="400">6  GND</text>
+<polyline points="550,810 1190,810" fill="none" stroke="#45515c" stroke-width="3"/>
+<text x="760" y="795" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#45515c" font-weight="400">GND</text>
+<text x="65" y="1014" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#b74339" font-weight="400">你图中P5的6脚接GND正确。5脚VCC接核心板3V3，不接VBAT_SW，也不接舵机VSERVO。</text>
+<text x="65" y="1060" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#b74339" font-weight="400">2脚CS → PB3；1脚CLK → PB4；CMD由MCU发出，DAT由接收器返回。</text>
+<text x="65" y="1106" font-family="Microsoft YaHei,sans-serif" font-size="24" fill="#b74339" font-weight="400">P5符号1～6必须与封装焊盘1～6及插头方向一致；方形1脚标记不等于已验证接收器插接朝向。</text>
+</svg>

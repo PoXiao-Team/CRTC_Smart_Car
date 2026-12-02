@@ -1,0 +1,15 @@
+{
+  "status": "data connections only; power capability unverified",
+  "checks": {
+    "mini_input_polarity": true,
+    "mini_output_negative": true,
+    "108_unique_terminals": true,
+    "only_screenshot_parts": true,
+    "P5_matches_user_order": true,
+    "P5_control_header_connections": true,
+    "logic_and_motor_share_mini1": true,
+    "servo_supply_separate": true,
+    "servo_pwm_direct": true,
+    "motor_pair_mapping": true
+  }
+}
