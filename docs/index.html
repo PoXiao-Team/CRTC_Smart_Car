@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="破晓战队 CRTC2026 铲车的 3D 结构、实物照片与工程资料。">
+  <meta name="theme-color" content="#122947">
+  <title>破晓战队 · CRTC2026 铲车</title>
+  <link rel="stylesheet" href="showcase/rover.css">
+  <script defer src="showcase/rover.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell navigation">
+      <a class="brand" href="./index.html">破晓战队 <span>CRTC2026</span></a>
+      <nav aria-label="页面导航">
+        <a href="#model">结构模型</a><a href="#photos">实车照片</a><a href="#engineering">工程资料</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro" aria-labelledby="title">
+      <p class="eyebrow">重庆大学机器人训练大赛 · 结赛归档</p>
+      <h1 id="title">四麦轮翻铲小车</h1>
+      <p>翻铲把平地上的方块抬入收纳盒，四个麦克纳姆轮让车体在狭小场地侧移。页面用 1 号车的实拍资料重建了这套结构。</p>
+    </section>
+    <section class="model" id="model" aria-labelledby="model-heading">
+      <div class="viewer">
+        <canvas id="rover" tabindex="0" aria-label="四麦轮小车三维示意，可用方向键旋转，用加减键缩放"></canvas>
+        <div class="fallback" id="fallback">
+          <img src="showcase/rover-preview.jpg" width="1200" height="700" alt="四麦轮翻铲小车模型，车头配红色铲板，车尾有透明收纳盒">
+        </div>
+        <div class="viewer-label">1 号车 <span>结构示意</span></div>
+        <span class="viewer-hint">拖动旋转 · 滚轮或按钮缩放</span>
+      </div>
+      <div class="model-controls">
+        <h2 id="model-heading">查看整车结构</h2>
+        <p>红色翻铲、蓝色金属底盘、黄色麦轮和透明收纳盒来自实拍。局部尺寸为近似值。</p>
+        <div class="controls" aria-label="模型控制">
+          <button id="shovel" aria-pressed="false" disabled>放下翻铲</button>
+          <button id="explode" aria-pressed="false" disabled>展开装配</button>
+          <button id="zoom-in" aria-label="放大模型" disabled>＋</button>
+          <button id="zoom-out" aria-label="缩小模型" disabled>−</button>
+          <button id="reset" disabled>复位</button>
+        </div>
+        <p class="fine-print">翻铲动画展示动作原理。实际行程和装配间隙以实车为准。</p>
+      </div>
+    </section>
+    <section class="section" id="photos" aria-labelledby="photos-heading">
+      <h2 id="photos-heading">实车照片</h2>
+      <div class="photo-grid">
+        <figure><img src="showcase/rover-side.jpg" width="940" height="700" alt="铲车侧面，透明收纳盒位于接线层上方，前方红色翻铲处于收起位置" loading="lazy"><figcaption>侧视 · 翻铲、麦轮与上层收纳</figcaption></figure>
+        <figure><img src="showcase/rover-front.jpg" width="780" height="720" alt="车头正面，蓝色支架将舵机固定在底盘上，红色铲板连在舵机输出端" loading="lazy"><figcaption>车头 · 舵机与翻铲固定方式</figcaption></figure>
+      </div>
+    </section>
+    <section class="section" id="engineering" aria-labelledby="engineering-heading">
+      <h2 id="engineering-heading">工程资料</h2>
+      <div class="engineering">
+        <a href="https://github.com/PoXiao-Team/CRTC_Smart_Car/blob/main/docs/机械篇.md"><strong>机械结构</strong><span>翻铲、舵机支架、麦轮与收纳盒</span></a>
+        <a href="https://github.com/PoXiao-Team/CRTC_Smart_Car/blob/main/docs/电控与PCB收尾记录.md"><strong>电控与 PCB</strong><span>固件版本、接线资料与复验结果</span></a>
+        <a href="https://github.com/PoXiao-Team/CRTC_Smart_Car"><strong>GitHub 仓库</strong><span>源码、工程日志与版本历史</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="shell">破晓战队 · 重庆大学 · CRTC2026</footer>
+</body>
+</html>
