@@ -9,9 +9,9 @@
 # CRTC2026 电控与 PCB 收尾记录
 
 <p>
-  <img src="https://img.shields.io/badge/Car02_Sim-67%2C807_Passing-0055a4?style=flat-square&labelColor=e6f1fc" alt="Car02 67807 Passing">
-  <img src="https://img.shields.io/badge/MeArm_Sim-19_Passing-2b7bc8?style=flat-square&labelColor=e6f1fc" alt="MeArm 19 Passing">
-  <img src="https://img.shields.io/badge/PCB_Revisions-V1%E2%80%93V3_%2F_R6-4c97df?style=flat-square&labelColor=e6f1fc" alt="PCB Revisions">
+  <img src="https://img.shields.io/badge/Car02_Sim-67%2C807_Passing-ffd300?style=flat-square&labelColor=1a1714" alt="Car02 67807 Passing">
+  <img src="https://img.shields.io/badge/MeArm_Sim-19_Passing-1a1714?style=flat-square&labelColor=fcf4df" alt="MeArm 19 Passing">
+  <img src="https://img.shields.io/badge/PCB_Revisions-V1%E2%80%93V3_%2F_R6-5c5548?style=flat-square&labelColor=fcf4df" alt="PCB Revisions">
 </p>
 
 > [!IMPORTANT]

@@ -11,28 +11,28 @@
 <br>
 
 <a href="https://poxiao-team.github.io/CRTC_Smart_Car/">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1400&color=0055A4&center=true&vCenter=true&width=700&height=36&lines=STM32F103+%2B+PS2+Mecanum+Rover+%C2%B7+Interactive+3D+Assembly;Car02+Dual-Servo+Firmware+%C2%B7+67%2C807+ARM+Simulation+Checks;MeArm+4-SG90+%C2%B7+V1%E2%80%93V3+%2F+R6+PCBs+%C2%B7+YOLOv8+%26+ROS+2+Vision" alt="动态工程摘要" />
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1400&color=B58600&center=true&vCenter=true&width=700&height=36&lines=STM32F103+%2B+PS2+Mecanum+Rover+%C2%B7+Interactive+3D+Assembly;Car02+Dual-Servo+Firmware+%C2%B7+67%2C807+ARM+Simulation+Checks;MeArm+4-SG90+%C2%B7+V1%E2%80%93V3+%2F+R6+PCBs+%C2%B7+YOLOv8+%26+ROS+2+Vision" alt="动态工程摘要" />
 </a>
 
 <p>
   <a href="https://github.com/PoXiao-Team/CRTC_Smart_Car/actions/workflows/verify.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/PoXiao-Team/CRTC_Smart_Car/verify.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=ffffff&label=CI%20Verify&color=0055a4" alt="CI Verify">
+    <img src="https://img.shields.io/github/actions/workflow/status/PoXiao-Team/CRTC_Smart_Car/verify.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=1a1714&label=CI%20Verify&labelColor=ffd300&color=1a1714" alt="CI Verify">
   </a>
   <a href="https://poxiao-team.github.io/CRTC_Smart_Car/">
-    <img src="https://img.shields.io/website?url=https%3A%2F%2Fpoxiao-team.github.io%2FCRTC_Smart_Car%2F&up_message=LIVE&down_message=CHECK&style=for-the-badge&logo=githubpages&logoColor=ffffff&label=3D%20Showcase&color=2b7bc8" alt="3D Showcase">
+    <img src="https://img.shields.io/website?url=https%3A%2F%2Fpoxiao-team.github.io%2FCRTC_Smart_Car%2F&up_message=LIVE&down_message=CHECK&style=for-the-badge&logo=githubpages&logoColor=ffd300&label=3D%20Showcase&labelColor=1a1714&color=ffd300" alt="3D Showcase">
   </a>
   <a href="https://github.com/PoXiao-Team/CRTC_Smart_Car/commits/main">
-    <img src="https://img.shields.io/github/last-commit/PoXiao-Team/CRTC_Smart_Car?style=for-the-badge&logo=git&logoColor=0055a4&label=Updated&labelColor=e5f1fc&color=4c97df" alt="Last Commit">
+    <img src="https://img.shields.io/github/last-commit/PoXiao-Team/CRTC_Smart_Car?style=for-the-badge&logo=git&logoColor=1a1714&label=Updated&labelColor=fcf4df&color=1a1714" alt="Last Commit">
   </a>
-  <img src="https://img.shields.io/github/repo-size/PoXiao-Team/CRTC_Smart_Car?style=for-the-badge&label=Repo%20Size&labelColor=e5f1fc&color=6cb0ec" alt="Repo Size">
+  <img src="https://img.shields.io/github/repo-size/PoXiao-Team/CRTC_Smart_Car?style=for-the-badge&label=Repo%20Size&labelColor=fcf4df&color=5c5548" alt="Repo Size">
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/STM32F103-e6f1fc?style=flat-square&logo=stmicroelectronics&logoColor=0055a4" alt="STM32F103">
-  <img src="https://img.shields.io/badge/C_Firmware-e6f1fc?style=flat-square&logo=c&logoColor=0055a4" alt="C Firmware">
-  <img src="https://img.shields.io/badge/EasyEDA_PCB-e6f1fc?style=flat-square&logo=kicad&logoColor=0055a4" alt="EasyEDA PCB">
-  <img src="https://img.shields.io/badge/ROS_2_%26_YOLOv8-e6f1fc?style=flat-square&logo=ros&logoColor=0055a4" alt="ROS 2 and YOLOv8">
-  <img src="https://img.shields.io/badge/Canvas_3D-e6f1fc?style=flat-square&logo=html5&logoColor=0055a4" alt="Canvas 3D">
+  <img src="https://img.shields.io/badge/STM32F103-fcf4df?style=flat-square&logo=stmicroelectronics&logoColor=1a1714" alt="STM32F103">
+  <img src="https://img.shields.io/badge/C_Firmware-fcf4df?style=flat-square&logo=c&logoColor=1a1714" alt="C Firmware">
+  <img src="https://img.shields.io/badge/EasyEDA_PCB-fcf4df?style=flat-square&logo=kicad&logoColor=1a1714" alt="EasyEDA PCB">
+  <img src="https://img.shields.io/badge/ROS_2_%26_YOLOv8-fcf4df?style=flat-square&logo=ros&logoColor=1a1714" alt="ROS 2 and YOLOv8">
+  <img src="https://img.shields.io/badge/Canvas_3D-fcf4df?style=flat-square&logo=html5&logoColor=1a1714" alt="Canvas 3D">
 </p>
 
 <p>
@@ -235,5 +235,5 @@ CRTC_Smart_Car/
 <br>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:b9dcfa,55:4e97db,100:0055a4&height=110&section=footer&text=PoXiao%20Team%20%C2%B7%20Chongqing%20University%20%C2%B7%20CRTC2026&fontSize=17&fontColor=ffffff&fontAlignY=72" alt="Footer Wave" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fcf4df,55:ffe047,100:ffd300&height=110&section=footer&text=PoXiao%20Team%20%C2%B7%20Chongqing%20University%20%C2%B7%20CRTC2026&fontSize=17&fontColor=1a1714&fontAlignY=72" alt="Footer Wave" width="100%" />
 </p>

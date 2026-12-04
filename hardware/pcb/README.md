@@ -9,9 +9,9 @@
 # CRTC2026 载板与接线资料
 
 <p>
-  <img src="https://img.shields.io/badge/EasyEDA-e6f1fc?style=flat-square&logo=kicad&logoColor=0055a4" alt="EasyEDA">
-  <img src="https://img.shields.io/badge/Single_MG995-80%C3%9780mm_%C2%B7_99_Nets-0055a4?style=flat-square&labelColor=e6f1fc" alt="Single MG995">
-  <img src="https://img.shields.io/badge/Multi_Servo_R6-108_Terminals_Checked-2b7bc8?style=flat-square&labelColor=e6f1fc" alt="R6 Checked">
+  <img src="https://img.shields.io/badge/EasyEDA-fcf4df?style=flat-square&logo=kicad&logoColor=1a1714" alt="EasyEDA">
+  <img src="https://img.shields.io/badge/Single_MG995-80%C3%9780mm_%C2%B7_99_Nets-ffd300?style=flat-square&labelColor=1a1714" alt="Single MG995">
+  <img src="https://img.shields.io/badge/Multi_Servo_R6-108_Terminals_Checked-1a1714?style=flat-square&labelColor=fcf4df" alt="R6 Checked">
 </p>
 
 按电路版本选用原理图、接线表和打板文件。供电分配、舵机类型及驱动端子逐版变化，接线与制板时以对应版本目录为准。

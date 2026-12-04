@@ -1,24 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="破晓战队 CRTC2026 四麦轮翻铲小车">
   <defs>
-    <linearGradient id="bg-crtc-light" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#f2f8ff"/>
-      <stop offset="52%" stop-color="#e3f1ff"/>
-      <stop offset="100%" stop-color="#d2e8ff"/>
+    <linearGradient id="bg-kv-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="62%" stop-color="#fdfaf0"/>
+      <stop offset="100%" stop-color="#fcf4df"/>
     </linearGradient>
-    <radialGradient id="glow-crtc-light" cx="80%" cy="46%" r="48%">
-      <stop offset="0%" stop-color="#0055a4" stop-opacity="0.14"/>
-      <stop offset="58%" stop-color="#4da3ec" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#f2f8ff" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid-crtc-light" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#0055a4" stroke-width="0.65" stroke-opacity="0.09"/>
+    <pattern id="grid-kv-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1a1714" stroke-width="0.6" stroke-opacity="0.06"/>
     </pattern>
-    <linearGradient id="accent-crtc-light" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0055a4"/>
-      <stop offset="55%" stop-color="#3b93e0"/>
-      <stop offset="100%" stop-color="#8ec7f8" stop-opacity="0.25"/>
-    </linearGradient>
-    <clipPath id="clip-crtc-light">
+    <clipPath id="clip-kv-light">
       <rect x="2" y="2" width="1196" height="316" rx="18"/>
     </clipPath>
     <style>
@@ -29,23 +19,32 @@
         50% { opacity: 0.35; }
       }
       @keyframes vecFlow {
-        0% { stroke-dashoffset: 36; opacity: 0.4; }
+        0% { stroke-dashoffset: 36; opacity: 0.45; }
         50% { opacity: 1; }
-        100% { stroke-dashoffset: 0; opacity: 0.4; }
+        100% { stroke-dashoffset: 0; opacity: 0.45; }
       }
       .dot-pulse { animation: pulseDot 2.4s ease-in-out infinite; }
       .vec-dash { stroke-dasharray: 6 6; animation: vecFlow 2.6s linear infinite; }
     </style>
   </defs>
 
-  <!-- Main Airy Light-Blue Card -->
-  <rect x="2" y="2" width="1196" height="316" rx="18" fill="url(#bg-crtc-light)" stroke="#a9ceee" stroke-width="1.5"/>
-  <rect x="2" y="2" width="1196" height="316" rx="18" fill="url(#grid-crtc-light)"/>
-  <rect x="2" y="2" width="1196" height="316" rx="18" fill="url(#glow-crtc-light)"/>
-  <rect x="2" y="2" width="1196" height="5" fill="url(#accent-crtc-light)" clip-path="url(#clip-crtc-light)"/>
+  <!-- Main Swiss Crisp White + Cream Card -->
+  <rect x="2" y="2" width="1196" height="316" rx="18" fill="url(#bg-kv-light)" stroke="#e6dec4" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="316" rx="18" fill="url(#grid-kv-light)"/>
+
+  <!-- Subtle CRTC Bauhaus Geometric Cream Motif (bottom-left watermark inspired by official manual) -->
+  <g clip-path="url(#clip-kv-light)" opacity="0.65">
+    <rect x="2" y="186" width="110" height="110" fill="#fcf4df"/>
+    <rect x="112" y="256" width="90" height="62" fill="#f7ebca"/>
+    <circle cx="112" cy="256" r="46" fill="#ffffff"/>
+    <path d="M 112 210 A 46 46 0 0 1 158 256 L 112 256 Z" fill="#fcf4df"/>
+  </g>
+
+  <!-- Top CRTC Official Yellow Bar -->
+  <rect x="2" y="2" width="1196" height="6" fill="#ffd300" clip-path="url(#clip-kv-light)"/>
 
   <!-- Corner Marks -->
-  <g stroke="#0055a4" stroke-opacity="0.4" stroke-width="1.3" fill="none">
+  <g stroke="#1a1714" stroke-opacity="0.32" stroke-width="1.3" fill="none">
     <path d="M 24 38 L 24 24 L 38 24"/>
     <path d="M 1162 24 L 1176 24 L 1176 38"/>
     <path d="M 24 282 L 24 296 L 38 296"/>
@@ -53,100 +52,105 @@
   </g>
 
   <!-- Left Content Column -->
-  <g transform="translate(58, 54)">
-    <rect x="0" y="0" width="388" height="28" rx="14" fill="#ffffff" fill-opacity="0.9" stroke="#9ec7ec" stroke-width="1"/>
-    <circle cx="16" cy="14" r="4" fill="#0055a4" class="dot-pulse"/>
-    <text x="29" y="18.5" class="mono" font-size="11.5" font-weight="600" fill="#0055a4" letter-spacing="1.2">CHONGQING UNIVERSITY · POXIAO TEAM</text>
+  <g transform="translate(58, 52)">
+    <!-- Eyebrow Pill with CRTC Geometric Mark -->
+    <rect x="0" y="0" width="388" height="30" rx="15" fill="#1a1714"/>
+    <circle cx="17" cy="15" r="4.5" fill="#ffd300" class="dot-pulse"/>
+    <text x="31" y="19.5" class="mono" font-size="11.5" font-weight="600" fill="#ffd300" letter-spacing="1.2">CRTC2026 · POXIAO TEAM · CQU</text>
 
-    <text x="0" y="88" class="sans" font-size="45" font-weight="700" fill="#0b2d56" letter-spacing="0.5">破晓战队 · CRTC2026</text>
-    <text x="2" y="122" class="mono" font-size="14" font-weight="600" fill="#2c639c" letter-spacing="1.5">MECANUM ROVER  /  STM32  /  CUSTOM PCB  /  VISION</text>
+    <!-- Main Title + CRTC Yellow Tag Block -->
+    <text x="0" y="90" class="sans" font-size="45" font-weight="800" fill="#1a1714" letter-spacing="0.5">破晓战队 · 四麦轮小车</text>
+    <rect x="466" y="48" width="126" height="46" rx="8" fill="#ffd300"/>
+    <text x="529" y="79" text-anchor="middle" class="mono" font-size="22" font-weight="800" fill="#1a1714">CRTC</text>
 
-    <line x1="0" y1="145" x2="560" y2="145" stroke="url(#accent-crtc-light)" stroke-width="1.2"/>
+    <text x="2" y="124" class="mono" font-size="13.8" font-weight="600" fill="#6b6352" letter-spacing="1.5">MECANUM ROVER  /  STM32  /  CUSTOM PCB  /  VISION</text>
 
-    <text x="0" y="176" class="sans" font-size="15.5" fill="#24476e">四麦轮翻铲小车结赛归档 · STM32 电控固件 · 自研载板与视觉实验记录</text>
+    <!-- Signature CRTC Yellow Rule -->
+    <line x1="0" y1="145" x2="592" y2="145" stroke="#ffd300" stroke-width="2.5"/>
 
-    <g transform="translate(0, 198)">
-      <rect x="0" y="0" width="174" height="34" rx="8" fill="#ffffff" fill-opacity="0.92" stroke="#aecfed" stroke-width="1"/>
-      <circle cx="16" cy="17" r="4" fill="#e53935"/>
-      <text x="28" y="21.5" class="sans" font-size="13" font-weight="600" fill="#133a66">1号车 · 3D 可展开</text>
+    <text x="0" y="177" class="sans" font-size="15.5" fill="#3a352c">重庆大学机器人训练大赛 1 号车结赛归档 · 电控变体、自研载板与 3D 展示</text>
 
-      <rect x="186" y="0" width="186" height="34" rx="8" fill="#ffffff" fill-opacity="0.92" stroke="#aecfed" stroke-width="1"/>
-      <circle cx="202" cy="17" r="4" fill="#0055a4"/>
-      <text x="214" y="21.5" class="sans" font-size="13" font-weight="600" fill="#133a66">Car02 · 67,807 仿真</text>
+    <!-- Spec Pills -->
+    <g transform="translate(0, 199)">
+      <rect x="0" y="0" width="176" height="34" rx="8" fill="#ffffff" stroke="#e2d9be" stroke-width="1.2"/>
+      <circle cx="16" cy="17" r="4.2" fill="#e53935"/>
+      <text x="28" y="21.5" class="sans" font-size="13" font-weight="600" fill="#1a1714">1号车 · 3D 可展开</text>
 
-      <rect x="384" y="0" width="178" height="34" rx="8" fill="#ffffff" fill-opacity="0.92" stroke="#aecfed" stroke-width="1"/>
-      <circle cx="400" cy="17" r="4" fill="#f59e0b"/>
-      <text x="412" y="21.5" class="sans" font-size="13" font-weight="600" fill="#133a66">V1–V3 / R6 载板</text>
+      <rect x="188" y="0" width="188" height="34" rx="8" fill="#ffffff" stroke="#e2d9be" stroke-width="1.2"/>
+      <circle cx="204" cy="17" r="4.2" fill="#ffd300" stroke="#b58900" stroke-width="0.8"/>
+      <text x="216" y="21.5" class="sans" font-size="13" font-weight="600" fill="#1a1714">Car02 · 67,807 仿真</text>
+
+      <rect x="388" y="0" width="178" height="34" rx="8" fill="#ffffff" stroke="#e2d9be" stroke-width="1.2"/>
+      <circle cx="404" cy="17" r="4.2" fill="#1a1714"/>
+      <text x="416" y="21.5" class="sans" font-size="13" font-weight="600" fill="#1a1714">V1–V3 / R6 载板</text>
     </g>
   </g>
 
-  <!-- Right Blueprint Schematic Panel: Top-Down Mecanum Shovel Rover CAD -->
+  <!-- Right Blueprint Schematic Panel -->
   <g>
-    <rect x="694" y="34" width="452" height="252" rx="14" fill="#ffffff" fill-opacity="0.88" stroke="#9ec5ea" stroke-width="1.3"/>
-    <text x="714" y="56" class="mono" font-size="10.5" font-weight="600" fill="#3a6b9e" letter-spacing="1.0">FIG.01  MECANUM CHASSIS + FRONT SHOVEL TOP-VIEW</text>
-    <text x="1084" y="56" class="mono" font-size="10.5" font-weight="700" fill="#0055a4">3D LIVE</text>
+    <rect x="694" y="34" width="452" height="252" rx="14" fill="#ffffff" stroke="#e2d9be" stroke-width="1.4"/>
+    <rect x="694" y="34" width="452" height="32" rx="14" fill="#fcf4df"/>
+    <rect x="694" y="52" width="452" height="14" fill="#fcf4df"/>
+    <line x1="694" y1="66" x2="1146" y2="66" stroke="#ffd300" stroke-width="1.6"/>
+    <text x="714" y="54" class="mono" font-size="10.5" font-weight="700" fill="#5b5342" letter-spacing="1.0">FIG.01  MECANUM CHASSIS + FRONT SHOVEL</text>
+    <text x="1082" y="54" class="mono" font-size="10.5" font-weight="800" fill="#1a1714">3D LIVE</text>
 
-    <!-- Omni-directional Motion Vectors -->
-    <g stroke="#0055a4" stroke-width="1.6" fill="none" stroke-opacity="0.65" class="vec-dash">
-      <line x1="916" y1="88" x2="916" y2="68"/>
-      <line x1="916" y1="224" x2="916" y2="244"/>
-      <line x1="756" y1="156" x2="730" y2="156"/>
-      <line x1="1076" y1="156" x2="1104" y2="156"/>
+    <!-- Omni-directional Vectors -->
+    <g stroke="#d4a000" stroke-width="1.8" fill="none" class="vec-dash">
+      <line x1="916" y1="92" x2="916" y2="75"/>
+      <line x1="916" y1="224" x2="916" y2="241"/>
+      <line x1="756" y1="158" x2="730" y2="158"/>
+      <line x1="1076" y1="158" x2="1104" y2="158"/>
     </g>
-    <g fill="#0055a4" fill-opacity="0.72">
-      <polygon points="916,64 911,72 921,72"/>
-      <polygon points="916,248 911,240 921,240"/>
-      <polygon points="726,156 734,151 734,161"/>
-      <polygon points="1108,156 1100,151 1100,161"/>
-    </g>
-
-    <!-- 4 Mecanum Wheels (Yellow-Amber + Diagonal Rollers) -->
-    <!-- Rear-Left -->
-    <g transform="translate(804, 96)">
-      <rect x="0" y="0" width="54" height="22" rx="5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
-      <line x1="10" y1="2" x2="18" y2="20" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
-      <line x1="23" y1="2" x2="31" y2="20" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
-      <line x1="36" y1="2" x2="44" y2="20" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
-    </g>
-    <!-- Front-Left -->
-    <g transform="translate(954, 96)">
-      <rect x="0" y="0" width="54" height="22" rx="5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
-      <line x1="18" y1="2" x2="10" y2="20" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
-      <line x1="31" y1="2" x2="23" y2="20" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
-      <line x1="44" y1="2" x2="36" y2="20" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
-    </g>
-    <!-- Rear-Right -->
-    <g transform="translate(804, 194)">
-      <rect x="0" y="0" width="54" height="22" rx="5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
-      <line x1="18" y1="2" x2="10" y2="20" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
-      <line x1="31" y1="2" x2="23" y2="20" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
-      <line x1="44" y1="2" x2="36" y2="20" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
-    </g>
-    <!-- Front-Right -->
-    <g transform="translate(954, 194)">
-      <rect x="0" y="0" width="54" height="22" rx="5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
-      <line x1="10" y1="2" x2="18" y2="20" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
-      <line x1="23" y1="2" x2="31" y2="20" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
-      <line x1="36" y1="2" x2="44" y2="20" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
+    <g fill="#d4a000">
+      <polygon points="916,71 911,79 921,79"/>
+      <polygon points="916,245 911,237 921,237"/>
+      <polygon points="726,158 734,153 734,163"/>
+      <polygon points="1108,158 1100,153 1100,163"/>
     </g>
 
-    <!-- Blue Metal Chassis Plate -->
-    <path d="M 786 116 L 1012 116 L 1034 126 L 1034 186 L 1012 196 L 786 196 Z" fill="#dbeeff" stroke="#0055a4" stroke-width="2"/>
-    <!-- Clear Storage Box Outline -->
-    <rect x="798" y="124" width="176" height="64" rx="6" fill="#ffffff" fill-opacity="0.72" stroke="#3b93e0" stroke-width="1.4" stroke-dasharray="5 3"/>
-    <text x="848" y="160" class="mono" font-size="10.5" font-weight="600" fill="#1e5a99">STORAGE BIN</text>
+    <!-- 4 Mecanum Wheels (CRTC Yellow + Carbon Rollers) -->
+    <g transform="translate(804, 98)">
+      <rect x="0" y="0" width="54" height="22" rx="5" fill="#ffd300" stroke="#1a1714" stroke-width="1.4"/>
+      <line x1="10" y1="2" x2="18" y2="20" stroke="#1a1714" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="23" y1="2" x2="31" y2="20" stroke="#1a1714" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="36" y1="2" x2="44" y2="20" stroke="#1a1714" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(954, 98)">
+      <rect x="0" y="0" width="54" height="22" rx="5" fill="#ffd300" stroke="#1a1714" stroke-width="1.4"/>
+      <line x1="18" y1="2" x2="10" y2="20" stroke="#1a1714" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="31" y1="2" x2="23" y2="20" stroke="#1a1714" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="44" y1="2" x2="36" y2="20" stroke="#1a1714" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(804, 196)">
+      <rect x="0" y="0" width="54" height="22" rx="5" fill="#ffd300" stroke="#1a1714" stroke-width="1.4"/>
+      <line x1="18" y1="2" x2="10" y2="20" stroke="#1a1714" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="31" y1="2" x2="23" y2="20" stroke="#1a1714" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="44" y1="2" x2="36" y2="20" stroke="#1a1714" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(954, 196)">
+      <rect x="0" y="0" width="54" height="22" rx="5" fill="#ffd300" stroke="#1a1714" stroke-width="1.4"/>
+      <line x1="10" y1="2" x2="18" y2="20" stroke="#1a1714" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="23" y1="2" x2="31" y2="20" stroke="#1a1714" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="36" y1="2" x2="44" y2="20" stroke="#1a1714" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
 
-    <!-- Servo Mount + Red Front Shovel -->
-    <rect x="990" y="138" width="28" height="36" rx="4" fill="#0055a4"/>
-    <path d="M 1022 124 L 1054 118 L 1062 128 L 1062 184 L 1054 194 L 1022 188 Z" fill="#e53935" fill-opacity="0.9" stroke="#991b1b" stroke-width="1.5"/>
-    <text x="1032" y="160" class="mono" font-size="9" font-weight="700" fill="#ffffff">V1</text>
+    <!-- Chassis Plate -->
+    <path d="M 786 118 L 1012 118 L 1034 128 L 1034 188 L 1012 198 L 786 198 Z" fill="#fcf4df" stroke="#1a1714" stroke-width="2"/>
+    <rect x="798" y="126" width="176" height="64" rx="6" fill="#ffffff" fill-opacity="0.88" stroke="#c9b88a" stroke-width="1.4" stroke-dasharray="5 3"/>
+    <text x="848" y="162" class="mono" font-size="10.5" font-weight="700" fill="#5b5342">STORAGE BIN</text>
+
+    <!-- Servo Mount + Red V1 Shovel -->
+    <rect x="990" y="140" width="28" height="36" rx="4" fill="#1a1714"/>
+    <path d="M 1022 126 L 1054 120 L 1062 130 L 1062 186 L 1054 196 L 1022 190 Z" fill="#e53935" stroke="#991b1b" stroke-width="1.5"/>
+    <text x="1032" y="162" class="mono" font-size="9" font-weight="700" fill="#ffffff">V1</text>
 
     <!-- Bottom Telemetry Strip -->
-    <g transform="translate(714, 256)">
-      <circle cx="6" cy="9" r="3.5" fill="#0055a4"/>
-      <text x="16" y="13" class="mono" font-size="10.2" font-weight="600" fill="#2c5c8f">STM32F103 · PS2 2.4G</text>
-      <circle cx="192" cy="9" r="3.5" fill="#e53935"/>
-      <text x="202" y="13" class="mono" font-size="10.2" font-weight="600" fill="#2c5c8f">1# SHOVEL · Car02 · MeArm</text>
+    <g transform="translate(714, 257)">
+      <circle cx="6" cy="9" r="3.8" fill="#ffd300" stroke="#b58900" stroke-width="0.8"/>
+      <text x="16" y="13" class="mono" font-size="10.2" font-weight="600" fill="#4f483b">STM32F103 · PS2 2.4G</text>
+      <circle cx="192" cy="9" r="3.8" fill="#e53935"/>
+      <text x="202" y="13" class="mono" font-size="10.2" font-weight="600" fill="#4f483b">1# SHOVEL · Car02 · MeArm</text>
     </g>
   </g>
 </svg>
