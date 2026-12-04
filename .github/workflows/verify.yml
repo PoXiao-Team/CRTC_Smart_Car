@@ -1,0 +1,75 @@
+name: Verify CRTC Archive
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check JS syntax
+        run: |
+          node --check docs/showcase/rover.js
+          node --check docs/showcase/interactive.js
+
+      - name: Verify SVGs, JSON simulation reports, and showcase assets
+        run: |
+          python -B -c "
+          import json, pathlib, re, urllib.parse, xml.etree.ElementTree as ET
+          root = pathlib.Path('.')
+          svgs = [
+              'docs/showcase/readme-hero-light.svg',
+              'docs/showcase/readme-hero-dark.svg',
+              'docs/showcase/section-divider.svg',
+          ]
+          for s in svgs:
+              ET.parse(root / s)
+          required = [
+              'README.md',
+              'docs/index.html',
+              'docs/showcase/rover.css',
+              'docs/showcase/rover.js',
+              'docs/showcase/interactive.js',
+              'docs/showcase/social-cover.jpg',
+              'docs/showcase/rover-preview.jpg',
+              'docs/showcase/rover-side.jpg',
+              'docs/showcase/rover-front.jpg',
+              'docs/showcase/pcb/single_mg995_layout.png',
+              'docs/showcase/pcb/single_mg995_power.png',
+              'docs/showcase/pcb/r6_power.png',
+              'docs/showcase/pcb/r6_pins.png',
+              'firmware/CRTC_Car02/test_report.json',
+          ]
+          missing = [p for p in required if not (root / p).is_file()]
+          assert not missing, f'Missing files: {missing}'
+          report = json.loads((root / 'firmware/CRTC_Car02/test_report.json').read_text(encoding='utf-8'))
+          assert report, 'Empty Car02 test report'
+          docs = [root / 'README.md', root / 'docs/index.html', root / 'docs/电控与PCB收尾记录.md', root / 'hardware/pcb/README.md']
+          broken = []
+          for f in docs:
+              txt = f.read_text(encoding='utf-8')
+              refs = re.findall(r'(?:src|href|srcset)=\"([^\"]+)\"', txt) + re.findall(r'\]\(([^)]+)\)', txt)
+              for m in refs:
+                  if m.startswith(('http://', 'https://', '#', 'mailto:')):
+                      continue
+                  m_clean = urllib.parse.unquote(m.split('#')[0])
+                  if m_clean and not (f.parent / m_clean).resolve().exists():
+                      broken.append((str(f), m))
+          assert not broken, f'Broken links: {broken}'
+          print('All CRTC assets, SVGs, JSON reports, and local links verified.')
+          "

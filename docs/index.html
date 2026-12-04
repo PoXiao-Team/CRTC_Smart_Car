@@ -3,65 +3,251 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="破晓战队 CRTC2026 铲车的 3D 结构、实物照片与工程资料。">
-  <meta name="theme-color" content="#122947">
-  <title>破晓战队 · CRTC2026 铲车</title>
+  <meta name="description" content="破晓战队 CRTC2026 四麦轮翻铲小车的交互 3D 结构、实车照片、麦轮全向示意、PCB 蓝图与工程资料。">
+  <meta name="theme-color" content="#0055a4">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="破晓战队 · CRTC2026 四麦轮翻铲小车">
+  <meta property="og:description" content="重庆大学机器人训练大赛 1 号车交互 3D 展示、STM32 固件变体与自研载板工程归档。">
+  <meta property="og:image" content="https://poxiao-team.github.io/CRTC_Smart_Car/showcase/social-cover.jpg">
+  <meta property="og:image:width" content="1520">
+  <meta property="og:image:height" content="720">
+  <title>破晓战队 · CRTC2026 四麦轮翻铲小车</title>
   <link rel="stylesheet" href="showcase/rover.css">
   <script defer src="showcase/rover.js"></script>
+  <script defer src="showcase/interactive.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
   <header class="masthead">
     <div class="shell navigation">
-      <a class="brand" href="./index.html">破晓战队 <span>CRTC2026</span></a>
+      <a class="brand" href="./index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        破晓战队 <span class="brand-sub">CRTC2026</span>
+      </a>
       <nav aria-label="页面导航">
-        <a href="#model">结构模型</a><a href="#photos">实车照片</a><a href="#engineering">工程资料</a>
+        <a href="#model">3D 结构</a>
+        <a href="#photos">实车照片</a>
+        <a href="#mecanum">麦轮示意</a>
+        <a href="#pcb">载板蓝图</a>
+        <a href="#engineering">工程资料</a>
+        <a class="nav-repo" href="https://github.com/PoXiao-Team/CRTC_Smart_Car">GitHub ↗</a>
       </nav>
     </div>
   </header>
-  <main class="shell">
+
+  <main class="shell" id="main">
     <section class="intro" aria-labelledby="title">
-      <p class="eyebrow">重庆大学机器人训练大赛 · 结赛归档</p>
-      <h1 id="title">四麦轮翻铲小车</h1>
-      <p>翻铲把平地上的方块抬入收纳盒，四个麦克纳姆轮让车体在狭小场地侧移。页面用 1 号车的实拍资料重建了这套结构。</p>
-    </section>
-    <section class="model" id="model" aria-labelledby="model-heading">
-      <div class="viewer">
-        <canvas id="rover" tabindex="0" aria-label="四麦轮小车三维示意，可用方向键旋转，用加减键缩放"></canvas>
-        <div class="fallback" id="fallback">
-          <img src="showcase/rover-preview.jpg" width="1200" height="700" alt="四麦轮翻铲小车模型，车头配红色铲板，车尾有透明收纳盒">
+      <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>CHONGQING UNIVERSITY · CRTC2026 · 结赛归档</p>
+      <div class="intro-grid">
+        <div>
+          <h1 id="title">四麦轮<br>翻铲小车</h1>
         </div>
-        <div class="viewer-label">1 号车 <span>结构示意</span></div>
-        <span class="viewer-hint">拖动旋转 · 滚轮或按钮缩放</span>
-      </div>
-      <div class="model-controls">
-        <h2 id="model-heading">查看整车结构</h2>
-        <p>红色翻铲、蓝色金属底盘、黄色麦轮和透明收纳盒来自实拍。局部尺寸为近似值。</p>
-        <div class="controls" aria-label="模型控制">
-          <button id="shovel" aria-pressed="false" disabled>放下翻铲</button>
-          <button id="explode" aria-pressed="false" disabled>展开装配</button>
-          <button id="zoom-in" aria-label="放大模型" disabled>＋</button>
-          <button id="zoom-out" aria-label="缩小模型" disabled>−</button>
-          <button id="reset" disabled>复位</button>
+        <div class="intro-copy">
+          <p>重庆大学机器人训练大赛 1 号车：红色前端翻铲把平地方块抬入透明收纳盒，四个麦克纳姆轮支持狭小场地内的全向平移与原地转向。页面基于队内实拍重建交互结构，并汇总三套固件与多版自研载板资料。</p>
+          <div class="intro-actions">
+            <a class="primary-link" href="#model">操作 3D 整车模型 <span aria-hidden="true">↓</span></a>
+            <a class="secondary-link" href="https://github.com/PoXiao-Team/CRTC_Smart_Car/blob/main/docs/%E7%94%B5%E6%8E%A7%E4%B8%8EPCB%E6%94%B6%E5%B0%BE%E8%AE%B0%E5%BD%95.md">电控与 PCB 收尾记录 <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
-        <p class="fine-print">翻铲动画展示动作原理。实际行程和装配间隙以实车为准。</p>
       </div>
     </section>
+
+    <section class="kpi-strip" aria-label="项目关键数据">
+      <div class="kpi-card">
+        <span class="kpi-label">Car02 双舵机仿真</span>
+        <strong class="kpi-value">67,807 <small>项通过</small></strong>
+        <span class="kpi-note">ARM Cortex-M3 指令级复验（11 组）</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">MeArm 四 SG90 固件</span>
+        <strong class="kpi-value">19 <small>项通过</small></strong>
+        <span class="kpi-note">CubeCLT 重建 · 逐轴点动与示教</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">自研载板迭代</span>
+        <strong class="kpi-value">5 <small>套方案</small></strong>
+        <span class="kpi-note">V1–V3 · 单 MG995 · 多舵机 R6</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">工程文档与分册</span>
+        <strong class="kpi-value">10 <small>份归档</small></strong>
+        <span class="kpi-note">机械 · 电控 · 硬件 · 视觉全流程</span>
+      </div>
+    </section>
+
+    <section class="section" id="model" aria-labelledby="model-heading">
+      <div class="section-head">
+        <div>
+          <p class="discipline">01 · INTERACTIVE 3D ASSEMBLY</p>
+          <h2 id="model-heading">1 号车交互 3D 结构</h2>
+        </div>
+        <p>红色 V1 翻铲、蓝色金属底盘、黄黑麦克纳姆轮与透明收纳盒依据实拍重建。拖动画面旋转视角，可切换翻铲动作或一键展开装配。</p>
+      </div>
+      <div class="model">
+        <div class="viewer">
+          <canvas id="rover" tabindex="0" aria-label="四麦轮小车三维示意，可用方向键旋转，用加减键缩放"></canvas>
+          <div class="fallback" id="fallback">
+            <img src="showcase/rover-preview.jpg" width="1200" height="700" alt="四麦轮翻铲小车模型，车头配红色铲板，车尾有透明收纳盒">
+          </div>
+          <div class="viewer-label">1 号车 <span>结构示意</span></div>
+          <span class="viewer-hint">拖动旋转 · 点击后滚轮或按钮缩放</span>
+        </div>
+        <div class="model-controls">
+          <p class="panel-tag">ASSEMBLY CONTROLS</p>
+          <h3>查看整车与机构动作</h3>
+          <p>支持翻铲起落动画与分层展开装配，便于观察底盘、电控接线层、支架与收纳盒的上下关系。</p>
+          <div class="controls" aria-label="模型控制">
+            <button id="shovel" aria-pressed="false" disabled>放下翻铲</button>
+            <button id="explode" aria-pressed="false" disabled>展开装配</button>
+            <button id="zoom-in" aria-label="放大模型" disabled>＋</button>
+            <button id="zoom-out" aria-label="缩小模型" disabled>−</button>
+            <button id="reset" disabled>复位</button>
+          </div>
+          <p class="fine-print">局部尺寸为近似值，翻铲动画展示动作原理；实际行程与装配间隙以实车为准。</p>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="photos" aria-labelledby="photos-heading">
-      <h2 id="photos-heading">实车照片</h2>
+      <div class="section-head">
+        <div>
+          <p class="discipline">02 · FIELD HARDWARE</p>
+          <h2 id="photos-heading">实车照片</h2>
+        </div>
+        <p>拍摄于重庆大学学生交叉创新中心，保留了底盘尺寸标尺、上层透明收纳盒与车头舵机支架安装细节。</p>
+      </div>
       <div class="photo-grid">
-        <figure><img src="showcase/rover-side.jpg" width="940" height="700" alt="铲车侧面，透明收纳盒位于接线层上方，前方红色翻铲处于收起位置" loading="lazy"><figcaption>侧视 · 翻铲、麦轮与上层收纳</figcaption></figure>
-        <figure><img src="showcase/rover-front.jpg" width="780" height="720" alt="车头正面，蓝色支架将舵机固定在底盘上，红色铲板连在舵机输出端" loading="lazy"><figcaption>车头 · 舵机与翻铲固定方式</figcaption></figure>
+        <figure>
+          <a href="showcase/rover-side.jpg"><img src="showcase/rover-side.jpg" width="940" height="700" alt="铲车侧面，透明收纳盒位于接线层上方，前方红色翻铲处于收起位置" loading="lazy"></a>
+          <figcaption>侧视 · 红色 V1 翻铲、四枚麦克纳姆轮与上层透明收纳盒</figcaption>
+        </figure>
+        <figure>
+          <a href="showcase/rover-front.jpg"><img src="showcase/rover-front.jpg" width="780" height="720" alt="车头正面，蓝色支架将舵机固定在底盘上，红色铲板连在舵机输出端" loading="lazy"></a>
+          <figcaption>车头 · 蓝色 3D 打印舵机支架与前端翻铲直连固定方式</figcaption>
+        </figure>
       </div>
     </section>
+
+    <section class="section" id="mecanum" aria-labelledby="mecanum-heading">
+      <div class="section-head">
+        <div>
+          <p class="discipline">03 · KINEMATICS & PS2 CONTROL</p>
+          <h2 id="mecanum-heading">PS2 遥控与四麦轮运动示意</h2>
+        </div>
+        <p>点击下方任意方向或转向指令，观察四个麦克纳姆轮（O-型辊子布置）的协同转向与整车合力方向。</p>
+      </div>
+      <div class="mecanum-lab">
+        <div class="mecanum-pad" role="group" aria-label="选择麦轮运动指令">
+          <button type="button" class="dir-btn" data-cmd="fl">↖ 左前</button>
+          <button type="button" class="dir-btn is-active" data-cmd="fwd" aria-pressed="true">↑ 前进</button>
+          <button type="button" class="dir-btn" data-cmd="fr">↗ 右前</button>
+          <button type="button" class="dir-btn" data-cmd="left">← 左移</button>
+          <button type="button" class="dir-btn" data-cmd="stop">■ 停止</button>
+          <button type="button" class="dir-btn" data-cmd="right">→ 右移</button>
+          <button type="button" class="dir-btn" data-cmd="ccw">↺ L1 逆时针</button>
+          <button type="button" class="dir-btn" data-cmd="back">↓ 后退</button>
+          <button type="button" class="dir-btn" data-cmd="cw">↻ R1 顺时针</button>
+        </div>
+        <div class="mecanum-stage">
+          <div class="chassis-diagram" aria-live="polite">
+            <div class="wheel-badge" id="w-lf"><span>LF 左前</span><strong data-dir="1">↑ 正转</strong></div>
+            <div class="wheel-badge" id="w-rf"><span>RF 右前</span><strong data-dir="1">↑ 正转</strong></div>
+            <div class="chassis-core">
+              <span class="chassis-front">▲ 车头 / 翻铲</span>
+              <strong id="mecanum-vector">↑ 整车直行前进</strong>
+              <span id="mecanum-note">四轮同向正转，侧向分力相互抵消</span>
+            </div>
+            <div class="wheel-badge" id="w-lr"><span>LR 左后</span><strong data-dir="1">↑ 正转</strong></div>
+            <div class="wheel-badge" id="w-rr"><span>RR 右后</span><strong data-dir="1">↑ 正转</strong></div>
+          </div>
+          <p class="fine-print">注：Car02 版本将原车尾改作新车头，八向平移相对初版旋转 180°，L1/R1 旋转方向照旧；实车接线极性请按对应固件版本核对。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pcb" aria-labelledby="pcb-heading">
+      <div class="section-head">
+        <div>
+          <p class="discipline">04 · CUSTOM PCB & WIRING</p>
+          <h2 id="pcb-heading">自研载板与供电蓝图</h2>
+        </div>
+        <p>从 V1–V3 底板到单 MG995（80×80 mm）与多舵机 R6（108 终端逻辑复核），切换下方标签查看核心布局、供电树与引脚映射。</p>
+      </div>
+      <div class="pcb-tabs" role="tablist" aria-label="切换载板工程图">
+        <button type="button" class="pcb-tab" role="tab" aria-selected="true"
+          data-src="showcase/pcb/single_mg995_layout.png"
+          data-alt="单 MG995 载板 80×80 mm 功能布局与左右双驱就近出线图"
+          data-caption="单 MG995 载板 · 80 × 80 mm 功能占位布局，左右各一块驱动就近接四轮电机，99 终端逻辑检查通过（物理封装与带载待实测）。">
+          1. 单 MG995 布局
+        </button>
+        <button type="button" class="pcb-tab" role="tab" aria-selected="false"
+          data-src="showcase/pcb/single_mg995_power.png"
+          data-alt="单 MG995 载板逻辑 5V 与舵机 5V 独立稳压供电树"
+          data-caption="单 MG995 供电树 · 逻辑 5V 与舵机 5V 双路独立稳压分配并统一共地，降低舵机大电流冲击对 MCU 的干扰。">
+          2. 单 MG995 供电树
+        </button>
+        <button type="button" class="pcb-tab" role="tab" aria-selected="false"
+          data-src="showcase/pcb/r6_power.png"
+          data-alt="多舵机 R6 载板既有器件供电分配蓝图"
+          data-caption="多舵机 R6 供电 · 面向两 MG995 + 两 SG90 扩展机械臂版本的既有器件供电分配方案。">
+          3. R6 供电方案
+        </button>
+        <button type="button" class="pcb-tab" role="tab" aria-selected="false"
+          data-src="showcase/pcb/r6_pins.png"
+          data-alt="多舵机 R6 STM32 舵机通道与 PS2 接收器引脚映射图"
+          data-caption="多舵机 R6 引脚映射 · STM32 舵机信号与 PS2 接收器端子分配（108 终端连接数据已复核，封装脚号与带载待实测）。">
+          4. R6 引脚映射
+        </button>
+      </div>
+      <figure class="pcb-frame">
+        <a id="pcb-img-link" href="showcase/pcb/single_mg995_layout.png">
+          <img id="pcb-img" src="showcase/pcb/single_mg995_layout.png" alt="单 MG995 载板 80×80 mm 功能布局与左右双驱就近出线图" loading="lazy">
+        </a>
+        <figcaption id="pcb-caption">单 MG995 载板 · 80 × 80 mm 功能占位布局，左右各一块驱动就近接四轮电机，99 终端逻辑检查通过（物理封装与带载待实测）。</figcaption>
+      </figure>
+    </section>
+
     <section class="section" id="engineering" aria-labelledby="engineering-heading">
-      <h2 id="engineering-heading">工程资料</h2>
+      <div class="section-head">
+        <div>
+          <p class="discipline">05 · ENGINEERING ARCHIVE</p>
+          <h2 id="engineering-heading">工程资料与源码索引</h2>
+        </div>
+        <p>所有文档、固件工程、立创 EDA 载板与视觉实验代码均按模块归档在 GitHub 仓库中。</p>
+      </div>
       <div class="engineering">
-        <a href="https://github.com/PoXiao-Team/CRTC_Smart_Car/blob/main/docs/机械篇.md"><strong>机械结构</strong><span>翻铲、舵机支架、麦轮与收纳盒</span></a>
-        <a href="https://github.com/PoXiao-Team/CRTC_Smart_Car/blob/main/docs/电控与PCB收尾记录.md"><strong>电控与 PCB</strong><span>固件版本、接线资料与复验结果</span></a>
-        <a href="https://github.com/PoXiao-Team/CRTC_Smart_Car"><strong>GitHub 仓库</strong><span>源码、工程日志与版本历史</span></a>
+        <a href="https://github.com/PoXiao-Team/CRTC_Smart_Car/blob/main/docs/%E6%9C%BA%E6%A2%B0%E7%AF%87.md">
+          <strong>机械结构篇 ↗</strong>
+          <span>V1 红色翻铲、蓝色舵机支架、四麦轮与透明收纳盒设计</span>
+        </a>
+        <a href="https://github.com/PoXiao-Team/CRTC_Smart_Car/blob/main/docs/%E7%94%B5%E6%8E%A7%E4%B8%8EPCB%E6%94%B6%E5%B0%BE%E8%AE%B0%E5%BD%95.md">
+          <strong>电控与 PCB 收尾记录 ↗</strong>
+          <span>1 号车、Car02、MeArm 固件版本对照与仿真验证状态</span>
+        </a>
+        <a href="https://github.com/PoXiao-Team/CRTC_Smart_Car/tree/main/hardware/pcb">
+          <strong>载板与打板目录 ↗</strong>
+          <span>V1–V3 立创 EDA、V2 Gerber、单 MG995 与 R6 离线图册</span>
+        </a>
+        <a href="https://github.com/PoXiao-Team/CRTC_Smart_Car/blob/main/docs/%E9%81%A5%E6%8E%A7%E4%B8%8E%E6%8C%87%E4%BB%A4%E7%AF%87.md">
+          <strong>遥控与指令篇 ↗</strong>
+          <span>PS2 手柄按键映射、四档速度 PWM 与舵机示教说明</span>
+        </a>
+        <a href="https://github.com/PoXiao-Team/CRTC_Smart_Car/blob/main/docs/%E8%A7%86%E8%A7%89%E7%AF%87.md">
+          <strong>视觉与无线实验 ↗</strong>
+          <span>ROS 2、OpenCV、YOLOv8 推理与 ESP32 通信实验记录</span>
+        </a>
+        <a href="https://github.com/PoXiao-Team/CRTC_Smart_Car">
+          <strong>GitHub 完整仓库 ↗</strong>
+          <span>浏览全部源码、工程日志、赛规解析与提交历史</span>
+        </a>
       </div>
     </section>
   </main>
-  <footer class="shell">破晓战队 · 重庆大学 · CRTC2026</footer>
+
+  <footer class="shell site-footer">
+    <span>破晓战队 · 重庆大学 · CRTC2026（王紫依 · 湛俊锋 · 谭翔珂 · 刘金昊 · 蓝朝棣）</span>
+    <a href="https://github.com/PoXiao-Team/CRTC_Smart_Car">GitHub</a>
+    <a href="https://github.com/PoXiao-Team/CRTC_Smart_Car/blob/main/docs/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE%E8%AF%B4%E6%98%8E.md">开源许可</a>
+  </footer>
 </body>
 </html>
